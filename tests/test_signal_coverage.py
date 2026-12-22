@@ -29,6 +29,22 @@ def test_short_indicator_cannot_hide_behind_long_window():
     assert not coverage.sufficient('AAPL', (14, 60), 100)
 
 
+def test_coverage_matches_expected_counts_for_sparse_histories():
+    windows_to_check = ((1,), (3,), (4,), (8,), (10,), (2, 5, 8), (1, 4, 9))
+    for mask in range(1 << 8):
+        observed_slots = [slot for slot in range(8) if mask & (1 << slot)]
+        coverage = SignalCoverage(10)
+        for slot in observed_slots:
+            coverage.observe('AAPL', slot)
+        for current_slot in range(7, 10):
+            for windows in windows_to_check:
+                expected = all(
+                    sum(current_slot-window < slot <= current_slot for slot in observed_slots) >= window*0.5
+                    for window in windows
+                )
+                assert coverage.sufficient('AAPL', windows, current_slot) == expected
+
+
 def test_duplicate_observations_cannot_fill_missing_bars():
     coverage = SignalCoverage(4)
     for _ in range(10):

@@ -41,3 +41,6 @@ Outputs are saved alongside the existing summary tables in
 
 Only existing `artifacts/json/trainable_penguin_parameter_log.json` histories are
 read. No simulation or training job is run.
+
+For the matching Fixed Month figures, see
+[README_fixed_month_training_progress.md](README_fixed_month_training_progress.md).

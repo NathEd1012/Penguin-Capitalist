@@ -3,6 +3,7 @@ from bisect import bisect_left, bisect_right
 from collections import defaultdict
 from datetime import datetime, time, timedelta, timezone
 from functools import lru_cache
+from math import ceil
 from zoneinfo import ZoneInfo
 
 import exchange_calendars as xcals
@@ -99,12 +100,20 @@ class SignalCoverage:
             del observations[:bisect_left(observations, slot-self.maximum_window+1)]
 
     def sufficient(self, symbol, windows, slot):
+        """Require recent coverage in each window, even when indicators compute.
+
+        Retained observations can satisfy indicator history requirements across
+        gaps. Passing a longer window does not imply a shorter window passes.
+        """
         if not windows:
             return True
         if slot is None:
             return False
         observations = self.observations.get(symbol, ())
-        return all(
-            len(observations)-bisect_left(observations, slot-window+1) >= window*MINIMUM_COVERAGE
-            for window in windows
-        )
+        for window in windows:
+            required = ceil(window*MINIMUM_COVERAGE)
+            # At least `required` observations lie in the window exactly when
+            # the required-th most recent observation reaches its start.
+            if len(observations) < required or observations[-required] < slot-window+1:
+                return False
+        return True

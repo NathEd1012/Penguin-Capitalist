@@ -393,6 +393,52 @@ def test_indicator_coverage_survives_normal_market_closures():
     assert p.coverage_blocked_orders == 0
 
 
+def test_computable_indicators_still_require_short_window_coverage(monkeypatch):
+    import math
+    from types import SimpleNamespace
+    from penguins.base_penguin import BasePenguin
+    from penguins.decision_utils import bollinger_bands, ker, relative_volume, rsi
+
+    computed = []
+    signal_time = BASE+timedelta(minutes=72)
+
+    class RecentGap(BasePenguin):
+        LOOKBACK_BARS = 62
+
+        def __init__(self):
+            super().__init__('RecentGap')
+            self.params = SimpleNamespace(rsi_period=14, bb_period=60, ker_period=14, rvol_period=14)
+
+        def set_current_timestamp(self, timestamp):
+            self.timestamp = timestamp
+
+        def decide(self, symbol, mid_prices, low, high, portfolio, spy_prices=None, volumes=None):
+            if self.timestamp != signal_time:
+                return 'HOLD', 0
+            computed.append((len(mid_prices), [
+                rsi(mid_prices, 14), ker(mid_prices, 14),
+                *bollinger_bands(mid_prices, 60, 2), relative_volume(volumes, 14),
+            ]))
+            return 'BUY', 1
+
+    # Ten missing bars leave 50/60 observations in the long window but only
+    # 4/14 in the short one. Retained history still contains 62 usable prices.
+    points = [(BASE+timedelta(minutes=i), bar(90+i/100)) for i in (*range(62), 72, 73)]
+    portfolio = run_replay(points, strategy=RecentGap)
+    assert not portfolio.trades
+    assert portfolio.coverage_blocked_decisions == 1
+    assert not computed
+
+    monkeypatch.setattr(RecentGap, 'COVERAGE_WINDOWS', (60,))
+    portfolio = run_replay(points, strategy=RecentGap)
+    assert len(computed) == 1
+    assert computed[0][0] == 62
+    assert all(math.isfinite(value) for value in computed[0][1])
+    assert portfolio.trades[0].action == 'BUY'
+    assert portfolio.trades[0].timestamp == signal_time
+    assert portfolio.coverage_blocked_decisions == 0
+
+
 def test_final_liquidation_does_not_use_prices_outside_configured_session():
     outside = datetime(2026, 1, 6, 2, tzinfo=UTC)  # 21:00 ET, after the late close.
     p = run_replay([(BASE, bar()), (BASE+timedelta(minutes=1), bar()), (outside, bar(101))])
