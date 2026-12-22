@@ -1,0 +1,1110 @@
+{
+  "collection": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/FlatBP100_0.1_1.0_TS500",
+  "metric": "return_pct",
+  "units": "%",
+  "years": [
+    2023,
+    2024
+  ],
+  "methods": {
+    "random": "Random",
+    "cmaes": "CMA-ES",
+    "tpe": "TPE",
+    "gpei": "GP-EI",
+    "gpucb": "GP-UCB"
+  },
+  "seeds": [
+    42
+  ],
+  "run_counts": {
+    "Completed": 10
+  },
+  "generated_at_utc": "2026-12-22T23:13:30.361192+00:00",
+  "average_buys": "mean executed test BUY orders across the same completed seeds as returns",
+  "standard_error": "sample SD (ddof=1) / sqrt(n); unavailable for fewer than two seeds",
+  "colormap": "viridis",
+  "vmin": -100,
+  "vmax": 50,
+  "cells": [
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -25.86,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 11111,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -63.33,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 24739,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -46.13,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3282,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 13.95,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 1853,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -3.21,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3899,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -65.7,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 46685,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -81.17,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 23423,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -15.08,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4118,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -6.88,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 94,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 24.05,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 8482,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -46.37,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 5800,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -60.91,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 20354,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -61.8,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4010,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 2.55,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 25247,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -69.82,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 69480,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -67.67,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 30088,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -71.72,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 26561,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -28.2,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3429,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 18.95,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 478,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 16.87,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 2902,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -61.72,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 18498,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -24.66,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 9017,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -33.13,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 14604,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 15.85,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 470,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -6.05,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 1726,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -30.4,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4489,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -28.72,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 13871,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -19.69,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 9759,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -5.75,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 541,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -74.87,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 23046,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -88.24,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 21247,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -13.73,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4748,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -34.52,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 13725,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 21.72,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 273,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 5.97,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 9477,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -15.74,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4396,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -42.53,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 14380,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 6.93,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 9395,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 14.97,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 2151,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -15.89,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 6777,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -20.18,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4656,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -5.55,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4842,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -34.97,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 6423,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 24.34,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 25,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2023,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 49.75,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3649,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -39.23,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 11312,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -25.68,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4126,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -46.99,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 13503,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 17.94,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3198,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -20.38,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 62,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 38.34,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 9805,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -24.41,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 7491,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -48.25,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4550,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -7.83,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 35,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2023,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 8.71,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4302,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "random",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -0.13,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 10192,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "cmaes",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -22.85,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 6553,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "tpe",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -43.76,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 24753,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 9.41,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 4226,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 10.97,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 8311,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    }
+  ]
+}

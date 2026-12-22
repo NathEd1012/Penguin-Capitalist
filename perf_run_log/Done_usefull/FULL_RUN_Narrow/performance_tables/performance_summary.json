@@ -1,0 +1,261 @@
+{
+  "collection": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/FULL_RUN_Narrow",
+  "metric": "return_pct",
+  "units": "%",
+  "years": [
+    2024
+  ],
+  "methods": {
+    "gpei": "GP-EI",
+    "gpucb": "GP-UCB"
+  },
+  "seeds": [
+    42
+  ],
+  "run_counts": {
+    "Completed": 2
+  },
+  "generated_at_utc": "2026-12-22T23:13:50.755880+00:00",
+  "average_buys": "mean executed test BUY orders across the same completed seeds as returns",
+  "standard_error": "sample SD (ddof=1) / sqrt(n); unavailable for fewer than two seeds",
+  "colormap": "viridis",
+  "vmin": -100,
+  "vmax": 50,
+  "cells": [
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -34.35,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 5436,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -30.08,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3879,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -36.78,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3816,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -28.85,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3922,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -50.77,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 9988,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -28.58,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3972,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -53.64,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3760,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "GentooPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -22.14,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 3901,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -99.65,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 71062,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 1,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -100.0,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 51600,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpei",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": -100.0,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 51600,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "variant": 2,
+      "year": 2024,
+      "method": "gpucb",
+      "metric": "return_pct",
+      "n": 1,
+      "expected_n": 1,
+      "mean": 0.0,
+      "sample_variance": null,
+      "standard_error": null,
+      "mean_buy_trades": 0,
+      "buy_count_n": 1,
+      "included_seeds": [
+        42
+      ],
+      "missing_seeds": []
+    }
+  ],
+  "run_layout": "Legacy flat runs; year, seed, method and training steps verified against saved log headers.",
+  "run_configurations": [
+    {
+      "run": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/FULL_RUN_Narrow/NARROW_GP_RS42_ei",
+      "year": 2024,
+      "method": "gpei",
+      "seed": 42,
+      "test_start_utc": "2025-01-01 00:00:00+00:00",
+      "test_end_exclusive_utc": "2026-07-01 00:00:00+00:00"
+    },
+    {
+      "run": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/FULL_RUN_Narrow/NARROW_GP_RS42_ucb",
+      "year": 2024,
+      "method": "gpucb",
+      "seed": 42,
+      "test_start_utc": "2025-01-01 00:00:00+00:00",
+      "test_end_exclusive_utc": "2026-07-01 00:00:00+00:00"
+    }
+  ]
+}

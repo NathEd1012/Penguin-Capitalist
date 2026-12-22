@@ -1,0 +1,108 @@
+{
+  "collection": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500",
+  "remove": [
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2023/RS_42/Lower_Mean_MR_2023_broad_gpbpucb_500_RS_42",
+      "job_id": "15929402",
+      "job_name": "Lower_Mean_MR_2023_broad_gpbpucb_500_RS_42",
+      "state": "NODE_FAIL",
+      "start": "2026-11-17T17:02:08",
+      "end": "2026-11-18T09:36:17",
+      "file_count": 11,
+      "bytes": 6810627
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2023/RS_42/Lower_Mean_MR_2023_broad_gpei_500_RS_42",
+      "job_id": "15929398",
+      "job_name": "Lower_Mean_MR_2023_broad_gpei_500_RS_42",
+      "state": "NODE_FAIL",
+      "start": "2026-11-17T15:44:45",
+      "end": "2026-11-18T09:39:37",
+      "file_count": 13,
+      "bytes": 6096385
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2023/RS_42/Lower_Mean_MR_2023_broad_gpucb_500_RS_42",
+      "job_id": "15929400",
+      "job_name": "Lower_Mean_MR_2023_broad_gpucb_500_RS_42",
+      "state": "NODE_FAIL",
+      "start": "2026-11-17T16:46:58",
+      "end": "2026-11-18T09:42:56",
+      "file_count": 11,
+      "bytes": 6046374
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpbpucb_500_RS_42",
+      "job_id": "15929403",
+      "job_name": "Lower_Mean_MR_2024_broad_gpbpucb_500_RS_42",
+      "state": "NODE_FAIL",
+      "start": "2026-11-17T17:04:49",
+      "end": "2026-11-18T09:36:17",
+      "file_count": 2,
+      "bytes": 281217
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpei_500_RS_42",
+      "job_id": "15929399",
+      "job_name": "Lower_Mean_MR_2024_broad_gpei_500_RS_42",
+      "state": "NODE_FAIL",
+      "start": "2026-11-17T16:37:28",
+      "end": "2026-11-18T09:42:56",
+      "file_count": 10,
+      "bytes": 5955018
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpei_500_RS_42_2",
+      "job_id": "15929399",
+      "job_name": "Lower_Mean_MR_2024_broad_gpei_500_RS_42",
+      "state": "FAILED",
+      "start": "2026-11-18T10:30:17",
+      "end": "2026-11-18T10:55:39",
+      "file_count": 2,
+      "bytes": 59296
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpucb_500_RS_42",
+      "job_id": "15929401",
+      "job_name": "Lower_Mean_MR_2024_broad_gpucb_500_RS_42",
+      "state": "NODE_FAIL",
+      "start": "2026-11-17T16:56:46",
+      "end": "2026-11-18T09:37:57",
+      "file_count": 13,
+      "bytes": 6273612
+    }
+  ],
+  "keep": [
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2023/RS_42/Lower_Mean_MR_2023_broad_gpbpucb_500_RS_42_2",
+      "reason": "completed metrics",
+      "metrics_sha256": "2f679da9dc670e82725be4a18754a9d71e9faf29f3f00ba8a5cb879db7cc2a72"
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2023/RS_42/Lower_Mean_MR_2023_broad_gpei_500_RS_42_2",
+      "reason": "completed metrics",
+      "metrics_sha256": "129e0fd41b490580fc998df3a7049ebcffeeb24afb0e7710a627599922ed6953"
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2023/RS_42/Lower_Mean_MR_2023_broad_gpucb_500_RS_42_2",
+      "reason": "completed metrics",
+      "metrics_sha256": "021e2a7cc272ed9e0b589ffa6fc04f7a102e7823b30c1e90f943b67155fcaa1d"
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpbpucb_500_RS_42_2",
+      "reason": "completed metrics",
+      "metrics_sha256": "0134a6fee70737ed9c130c716cbfc8e5e9a714cd2c0749fbfa9bdcbb701b3056"
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpei_500_RS_42_3",
+      "reason": "RUNNING",
+      "job_id": "15953569"
+    },
+    {
+      "path": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Lower_Mean_GP_1.0_TS500/Year2024/RS_42/Lower_Mean_MR_2024_broad_gpucb_500_RS_42_2",
+      "reason": "completed metrics",
+      "metrics_sha256": "620c69272616af511b126f1d65757ebed3e9914bd6bf1000daaef2b0faa5c231"
+    }
+  ],
+  "deleted_at_utc": "2026-11-19T09:59:50.006911+00:00"
+}

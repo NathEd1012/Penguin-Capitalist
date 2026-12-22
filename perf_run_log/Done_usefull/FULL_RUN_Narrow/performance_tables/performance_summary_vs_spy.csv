@@ -1,0 +1,13 @@
+strategy,variant,year,method,metric,n,expected_n,mean,sample_variance,standard_error,mean_buy_trades,buy_count_n,included_seeds,missing_seeds
+EmperorPenguin,1,2024,gpei,excess_return_pp,1,1,-61.49,,,5436,1,42,
+EmperorPenguin,1,2024,gpucb,excess_return_pp,1,1,-57.22,,,3879,1,42,
+EmperorPenguin,2,2024,gpei,excess_return_pp,1,1,-63.92,,,3816,1,42,
+EmperorPenguin,2,2024,gpucb,excess_return_pp,1,1,-55.99,,,3922,1,42,
+GentooPenguin,1,2024,gpei,excess_return_pp,1,1,-77.91,,,9988,1,42,
+GentooPenguin,1,2024,gpucb,excess_return_pp,1,1,-55.72,,,3972,1,42,
+GentooPenguin,2,2024,gpei,excess_return_pp,1,1,-80.78,,,3760,1,42,
+GentooPenguin,2,2024,gpucb,excess_return_pp,1,1,-49.28,,,3901,1,42,
+RockhopperPenguin,1,2024,gpei,excess_return_pp,1,1,-126.79,,,71062,1,42,
+RockhopperPenguin,1,2024,gpucb,excess_return_pp,1,1,-127.14,,,51600,1,42,
+RockhopperPenguin,2,2024,gpei,excess_return_pp,1,1,-127.14,,,51600,1,42,
+RockhopperPenguin,2,2024,gpucb,excess_return_pp,1,1,-27.14,,,0,1,42,

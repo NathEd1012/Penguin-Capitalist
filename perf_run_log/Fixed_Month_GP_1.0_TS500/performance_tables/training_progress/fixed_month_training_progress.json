@@ -1,0 +1,6822 @@
+{
+  "root": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS500",
+  "training_steps": 500,
+  "window_months": 9,
+  "checkpoints": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500
+  ],
+  "seeds": [
+    42
+  ],
+  "configuration": {
+    "subset_months": 9,
+    "subset_stocks": 50,
+    "relative_to": "SPY",
+    "training_transaction_cost": 1.0,
+    "minimum_buy_trades": 20,
+    "activity_penalty_capital_multiplier": 1.5,
+    "ker_neg_mult": 1.0,
+    "activity_penalty_max": 150000.0
+  },
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "strategies": [
+    "EmperorPenguin",
+    "GentooPenguin",
+    "RockhopperPenguin"
+  ],
+  "methods": [
+    [
+      "random",
+      "Random"
+    ],
+    [
+      "cmaes",
+      "CMA-ES"
+    ],
+    [
+      "tpe",
+      "TPE"
+    ],
+    [
+      "gpei",
+      "GP-EI"
+    ],
+    [
+      "gpucb",
+      "GP-UCB"
+    ]
+  ],
+  "metric": "objective_value",
+  "units": "USD",
+  "objective": "profit relative to SPY minus activity penalty",
+  "aggregation": "per year and method: mean over seeds of max(objective_value for trials 1..N)",
+  "standard_error": "sample standard deviation of seed maxima / sqrt(n), ddof=1; null for n=1",
+  "selection": "direct Year*/RS_*/Fixed_Month_MR_* runs only; older MR_* and nested archives excluded",
+  "cells": [
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 3161.66,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 12189.62,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 18372.13,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 21023.07,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 22807.489999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 22807.489999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 26768.46,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 26768.46,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 26768.46,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 26768.46,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 12126.619999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 61166.15,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 75872.22,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 75872.22,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 75872.22,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 75872.22,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 94020.27,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 112462.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 112462.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 112462.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 14135.619999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 16924.14,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 22476.56,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 71534.54,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 123516.36,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 123516.36,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 123516.36,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 123516.36,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 123516.36,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 166587.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 28613.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 7405.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 19564.379999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 25932.059999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 25932.059999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 25932.059999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 25932.059999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 26165.66,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 37669.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 42982.79,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 42982.79,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -14542.37,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -6370.950000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -1793.9700000000012,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 20873.629999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 20873.629999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 20873.629999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 20873.629999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 21568.230000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 21568.230000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 21568.230000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 17622.78,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 22858.449999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 27502.379999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 33280.48,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 64014.85999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 64014.85999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 64014.85999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 64014.85999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 64014.85999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 64014.85999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 5462.579999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 71236.26000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 30014.260000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -13290.58,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -11543.150000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -11543.150000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -11514.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -11514.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -10227.25,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -10227.25,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -10227.25,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -10227.25,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -9774.94,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 20522.9,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 22134.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 22516.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 22695.12,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 24497.07,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 25238.33,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 26907.07,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 31807.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 31807.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 31807.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 22971.14,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 23236.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 23379.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 23379.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 23956.760000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 23956.760000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 23956.760000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 23956.760000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 23956.760000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 23956.760000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 22885.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 23107.84,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 23290.17,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 23360.739999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 26226.309999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 26711.11,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 28655.11,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 28655.11,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 28655.11,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 28655.11,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 19124.71,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 67192.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 23181.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 23501.92,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 23501.92,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 23501.92,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 23501.92,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 23868.129999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 23868.129999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 23868.129999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 23868.129999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 23868.129999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -10971.66,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -1190.4900000000016,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -1190.4900000000016,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -1190.4900000000016,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -1190.4900000000016,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -1190.4900000000016,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 1468.42,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 4934.5599999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 4934.5599999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 4934.5599999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 71855.31,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 4810.4299999999985,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 26717.63,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 75527.15000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 83302.3,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 83302.3,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 83302.3,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 83302.3,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 83302.3,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 94537.69,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 94537.69,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -7680.200000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -7680.200000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -3145.4500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 9182.689999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -22426.510000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -8058.3200000000015,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -3943.3600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -3943.3600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -3943.3600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 23041.350000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 23041.350000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 23041.350000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 23041.350000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 23041.350000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 26452.54,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 26452.54,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 26452.54,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 48307.03999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 38624.619999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 47845.71000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 47845.71000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 47845.71000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 56865.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 56865.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 70323.35,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 70323.35,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 70323.35,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 70323.35,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -20545.06,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -20107.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -18297.539999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -18297.539999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -10945.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -8041.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -8041.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -3872.9500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -3872.9500000000007,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -121.60000000000218,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -20456.850000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -16975.83,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -15763.720000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -12538.61,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -12538.61,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -12538.61,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -12306.43,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -12306.43,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -5436.390000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -5436.390000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 50139.340000000004,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 50139.340000000004,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 50139.340000000004,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 54488.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 54488.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 54488.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 54488.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 63843.84,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 63843.84,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 63843.84,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 22886.600000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 127269.39000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 127269.39000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 180394.00999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 9959.42,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 9959.42,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 15528.789999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 15528.789999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 23812.29,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 29992.309999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 41597.05,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 41597.05,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 42164.909999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 42164.909999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 19738.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 19738.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 19738.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 19738.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 19738.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 19738.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 25615.199999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 25615.199999999997,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 52294.85,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 52294.85,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 23690.97,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 27139.28,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 40779.71000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 40779.71000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 93501.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 93501.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 93501.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 93501.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 93501.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 93501.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -9835.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -9835.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -9835.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -8564.630000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 88286.48000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 18546.4,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 32878.02,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 32878.02,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 36234.22,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 121123.05000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 121123.05000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 121123.05000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 121123.05000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 121123.05000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 121123.05000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -13303.6,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 4448.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -8431.1,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -7387.58,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 4902.669999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 4902.669999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 5682.919999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 5682.919999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 5682.919999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 5682.919999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 5682.919999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 5682.919999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 30682.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 30682.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 30682.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 31788.550000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 29327.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 29327.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 33727.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 23249.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 24137.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 24137.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 24137.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 24137.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 24137.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 24137.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 27974.83,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 27974.83,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 27974.83,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 23249.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 27052.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 24420.02,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 24592.63,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 35550.15,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 35550.15,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 39326.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 39326.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 39326.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 39326.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 39326.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 39326.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 4988.439999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 4988.439999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 4988.439999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 9352.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 9352.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 9352.91,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 20797.19,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 20797.19,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 20797.19,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 52095.600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 86110.04000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 86110.04000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 86110.04000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 86110.04000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 86110.04000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 106747.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 106747.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 106747.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 106747.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 106747.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 16933.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 52847.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 52847.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 52847.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 52847.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 52847.31999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 88722.28,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 88722.28,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 88722.28,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 131413.34999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -1742.8100000000013,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 14317.0,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 14317.0,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 14317.0,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -6509.310000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -2792.9800000000005,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 16286.41,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -5247.7199999999975,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -685.6500000000015,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 470.2900000000009,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 6522.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 14330.060000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 14330.060000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 33412.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 33412.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 33412.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 33412.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 16397.7,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 60096.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 60096.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 60096.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 61579.869999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 61579.869999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 61579.869999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 61579.869999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 61579.869999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 61579.869999999995,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 124.38000000000102,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 12389.739999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 18113.2,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 29788.94,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 39752.33,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 39752.33,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 69928.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 69928.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 69928.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 69928.04,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -11937.460000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -8733.230000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -8733.230000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -8733.230000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 11655.099999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 11655.099999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 11655.099999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 11655.099999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 11655.099999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 11655.099999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -3108.779999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -3108.779999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -3108.779999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -3108.779999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -3108.779999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 5568.23,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 5568.23,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 5568.23,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 5568.23,
+      "standard_error": null
+    },
+    {
+      "strategy": "GentooPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 5568.23,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 48767.979999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 48767.979999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 48767.979999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 49915.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 50916.479999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 50916.479999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 50916.479999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 50916.479999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 109078.31000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 109078.31000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 54966.03,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 79242.54000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 79242.54000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 11679.92,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 12440.07,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 17957.7,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 17957.7,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 33932.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 33932.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 33932.38,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 41778.68,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 41778.68,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 50055.76,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 15301.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 15301.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 15301.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 15301.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 15301.89,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 46740.47,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 46740.47,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 46740.47,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 46740.47,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 46740.47,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 38284.81,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 51209.87,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 69099.67,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 84510.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 84510.74,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 106731.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 106731.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 106731.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 106731.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2020,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 106731.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 1365.989999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 37465.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 37465.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 67440.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 67440.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 67440.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 67545.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 67545.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 67545.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 67545.14000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 13376.669999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 18082.739999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 21964.85,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 21964.85,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 31827.86,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 40070.64,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 66711.73000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 66711.73000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 66711.73000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 66711.73000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 18775.480000000003,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 82407.57,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 524.3600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 524.3600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 6074.52,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 7016.509999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 9166.650000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 42286.79,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2021,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 71444.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 31745.66,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 35183.17,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 35183.17,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 35183.17,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 37038.229999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 37038.229999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 44159.08,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 44159.08,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 44159.08,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 44159.08,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 22898.71,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 23159.82,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 23209.96,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 24339.44,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 29676.98,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 29676.98,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 29676.98,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 29676.98,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 29676.98,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 33557.51,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 27717.969999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 22993.71,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 23568.75,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 23568.75,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 23568.75,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 23568.75,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 49515.29,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 49515.29,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 49515.29,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 49515.29,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 49515.29,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 23563.18,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 23563.18,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 23694.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 23694.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 25162.73,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 25162.73,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 25162.73,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 25162.73,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 25162.73,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2022,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 25162.73,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 6977.299999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 7644.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 18202.05,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 20546.28,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 24180.34,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 24180.34,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 24180.34,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 42179.350000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 42179.350000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 42179.350000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 42389.990000000005,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 42389.990000000005,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 42389.990000000005,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 52287.45,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 59432.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 59432.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 59432.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 59432.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 59432.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 59432.16,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 24591.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 51190.130000000005,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 51190.130000000005,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 54536.78999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 54536.78999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 54536.78999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 111460.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 111460.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 111460.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 111460.72,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 6977.299999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 6977.299999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 6977.299999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 6977.299999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 18272.12,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 18272.12,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 18272.12,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 38784.64,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 38784.64,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 38784.64,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 53916.59,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2023,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 61630.07000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 5158.5,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 7696.169999999998,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 60562.159999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 60562.159999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 78165.12999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 78165.12999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 78165.12999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 78165.12999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 78165.12999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "cmaes",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 78165.12999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 10489.530000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 10489.530000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 45179.56999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 45179.56999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 45179.56999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 67476.76999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 67476.76999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 67476.76999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 67476.76999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpei",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 67476.76999999999,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": 41889.600000000006,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": 84761.55,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": 84761.55,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": 84761.55,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": 84761.55,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": 84761.55,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": 131103.22,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": 151778.56,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": 151778.56,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "gpucb",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": 319974.20999999996,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -13329.990000000002,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -5346.050000000001,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "random",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -2824.3799999999974,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 50,
+      "n": 1,
+      "mean_best_objective": -15731.09,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 100,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 150,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 200,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 250,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 300,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 350,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 400,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 450,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "year": 2024,
+      "method": "tpe",
+      "training_steps": 500,
+      "n": 1,
+      "mean_best_objective": -11885.32,
+      "standard_error": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+strategy,method,method_label,years,seeds_per_year,n_per_variant,variant_1_mean_excess_pp,variant_2_mean_excess_pp,variant_1_minus_2_pp,higher_mean_variant,variant_1_year_wins,variant_2_year_wins,tied_years
+EmperorPenguin,random,Random,5,5,25,-65.5428,-70.5348,4.992,1,3,2,0
+EmperorPenguin,cmaes,CMA-ES,5,5,25,-61.3044,-61.298,-0.0064,2,1,4,0
+EmperorPenguin,tpe,TPE,5,5,25,-65.5028,-63.0452,-2.4576,2,1,4,0
+EmperorPenguin,gpei,GP-EI,5,5,25,-24.8884,-29.7116,4.8232,1,5,0,0
+EmperorPenguin,gpucb,GP-UCB,5,5,25,-21.8992,-26.032,4.1328,1,3,2,0
+GentooPenguin,random,Random,5,5,25,-56.2408,-62.1344,5.8936,1,4,1,0
+GentooPenguin,cmaes,CMA-ES,5,5,25,-63.8152,-65.2292,1.414,1,2,3,0
+GentooPenguin,tpe,TPE,5,5,25,-47.0608,-49.384,2.3232,1,2,3,0
+GentooPenguin,gpei,GP-EI,5,5,25,-27.832,-25.6796,-2.1524,2,2,3,0
+GentooPenguin,gpucb,GP-UCB,5,5,25,-6.0636,-20.6428,14.5792,1,4,1,0
+RockhopperPenguin,random,Random,5,5,25,-55.0984,-55.8112,0.7128,1,3,2,0
+RockhopperPenguin,cmaes,CMA-ES,5,5,25,-48.522,-52.128,3.606,1,3,2,0
+RockhopperPenguin,tpe,TPE,5,5,25,-48.6628,-50.8204,2.1576,1,3,2,0
+RockhopperPenguin,gpei,GP-EI,5,5,25,-21.848,-30.3116,8.4636,1,4,1,0
+RockhopperPenguin,gpucb,GP-UCB,5,5,25,-15.3036,-32.676,17.3724,1,4,1,0

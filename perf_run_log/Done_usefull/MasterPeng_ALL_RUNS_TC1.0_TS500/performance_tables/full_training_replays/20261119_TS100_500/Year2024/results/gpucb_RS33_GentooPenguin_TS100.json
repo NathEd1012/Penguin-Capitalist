@@ -1,0 +1,18 @@
+{
+  "key": "7dc6339c83ff4f1e4b8f76bc4c8dad593c46989b162e63d43df0b3b28c626b23",
+  "status": "Completed",
+  "metrics": {
+    "total_return": 17408.33,
+    "return_pct": 17.41,
+    "max_drawdown": -14.68,
+    "sharpe_ratio": 0.04,
+    "total_trades": 170,
+    "buy_trades": 93,
+    "sell_trades": 77,
+    "final_value": 117408.33,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 10055341,
+    "coverage_blocked_orders": 0
+  },
+  "execution_seconds": 1592.239
+}

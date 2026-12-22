@@ -1,0 +1,783 @@
+{
+  "source_pdf": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/MasterPeng_ALL_RUNS_TC1.0_TS500/performance_summary_vs_spy.pdf",
+  "source_cell_statistics": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/MasterPeng_ALL_RUNS_TC1.0_TS500/performance_tables/performance_summary_vs_spy.json",
+  "source_seed_results": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/MasterPeng_ALL_RUNS_TC1.0_TS500/performance_tables/seed_results.csv",
+  "verified_pdf_pages": 6,
+  "verified_pdf_cells": 150,
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "seeds": [
+    11,
+    22,
+    33,
+    42,
+    55
+  ],
+  "metric": "excess_return_pp",
+  "units": "percentage points",
+  "aggregation": "Within each strategy and method, arithmetic mean of five yearly seed means; years equally weighted. Uses unrounded numeric exports, not rounded PDF text.",
+  "interpretation": "Higher is better; negative values underperform same-run SPY. V1 minus V2 is positive when variant 1 leads. Descriptive averages, not annualized or compounded returns.",
+  "group_wins": {
+    "1": 12,
+    "2": 3
+  },
+  "comparisons": [
+    {
+      "strategy": "EmperorPenguin",
+      "method": "random",
+      "method_label": "Random",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -65.5428,
+      "variant_2_mean_excess_pp": -70.5348,
+      "variant_1_minus_2_pp": 4.992,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 3,
+      "variant_2_year_wins": 2,
+      "tied_years": 0
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "cmaes",
+      "method_label": "CMA-ES",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -61.3044,
+      "variant_2_mean_excess_pp": -61.298,
+      "variant_1_minus_2_pp": -0.0064,
+      "higher_mean_variant": 2,
+      "variant_1_year_wins": 1,
+      "variant_2_year_wins": 4,
+      "tied_years": 0
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "tpe",
+      "method_label": "TPE",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -65.5028,
+      "variant_2_mean_excess_pp": -63.0452,
+      "variant_1_minus_2_pp": -2.4576,
+      "higher_mean_variant": 2,
+      "variant_1_year_wins": 1,
+      "variant_2_year_wins": 4,
+      "tied_years": 0
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpei",
+      "method_label": "GP-EI",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -24.8884,
+      "variant_2_mean_excess_pp": -29.7116,
+      "variant_1_minus_2_pp": 4.8232,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 5,
+      "variant_2_year_wins": 0,
+      "tied_years": 0
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpucb",
+      "method_label": "GP-UCB",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -21.8992,
+      "variant_2_mean_excess_pp": -26.032,
+      "variant_1_minus_2_pp": 4.1328,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 3,
+      "variant_2_year_wins": 2,
+      "tied_years": 0
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "random",
+      "method_label": "Random",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -56.2408,
+      "variant_2_mean_excess_pp": -62.1344,
+      "variant_1_minus_2_pp": 5.8936,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 4,
+      "variant_2_year_wins": 1,
+      "tied_years": 0
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "cmaes",
+      "method_label": "CMA-ES",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -63.8152,
+      "variant_2_mean_excess_pp": -65.2292,
+      "variant_1_minus_2_pp": 1.414,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 2,
+      "variant_2_year_wins": 3,
+      "tied_years": 0
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "tpe",
+      "method_label": "TPE",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -47.0608,
+      "variant_2_mean_excess_pp": -49.384,
+      "variant_1_minus_2_pp": 2.3232,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 2,
+      "variant_2_year_wins": 3,
+      "tied_years": 0
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpei",
+      "method_label": "GP-EI",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -27.832,
+      "variant_2_mean_excess_pp": -25.6796,
+      "variant_1_minus_2_pp": -2.1524,
+      "higher_mean_variant": 2,
+      "variant_1_year_wins": 2,
+      "variant_2_year_wins": 3,
+      "tied_years": 0
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpucb",
+      "method_label": "GP-UCB",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -6.0636,
+      "variant_2_mean_excess_pp": -20.6428,
+      "variant_1_minus_2_pp": 14.5792,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 4,
+      "variant_2_year_wins": 1,
+      "tied_years": 0
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "random",
+      "method_label": "Random",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -55.0984,
+      "variant_2_mean_excess_pp": -55.8112,
+      "variant_1_minus_2_pp": 0.7128,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 3,
+      "variant_2_year_wins": 2,
+      "tied_years": 0
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "cmaes",
+      "method_label": "CMA-ES",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -48.522,
+      "variant_2_mean_excess_pp": -52.128,
+      "variant_1_minus_2_pp": 3.606,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 3,
+      "variant_2_year_wins": 2,
+      "tied_years": 0
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "tpe",
+      "method_label": "TPE",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -48.6628,
+      "variant_2_mean_excess_pp": -50.8204,
+      "variant_1_minus_2_pp": 2.1576,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 3,
+      "variant_2_year_wins": 2,
+      "tied_years": 0
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpei",
+      "method_label": "GP-EI",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -21.848,
+      "variant_2_mean_excess_pp": -30.3116,
+      "variant_1_minus_2_pp": 8.4636,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 4,
+      "variant_2_year_wins": 1,
+      "tied_years": 0
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpucb",
+      "method_label": "GP-UCB",
+      "years": 5,
+      "seeds_per_year": 5,
+      "n_per_variant": 25,
+      "variant_1_mean_excess_pp": -15.3036,
+      "variant_2_mean_excess_pp": -32.676,
+      "variant_1_minus_2_pp": 17.3724,
+      "higher_mean_variant": 1,
+      "variant_1_year_wins": 4,
+      "variant_2_year_wins": 1,
+      "tied_years": 0
+    }
+  ],
+  "yearly_means": [
+    {
+      "strategy": "EmperorPenguin",
+      "method": "random",
+      "year": 2020,
+      "variant_1_mean_pp": -70.53,
+      "variant_2_mean_pp": -61.21
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "random",
+      "year": 2021,
+      "variant_1_mean_pp": -28.278,
+      "variant_2_mean_pp": -47.104
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "random",
+      "year": 2022,
+      "variant_1_mean_pp": -66.034,
+      "variant_2_mean_pp": -71.756
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "random",
+      "year": 2023,
+      "variant_1_mean_pp": -76.954,
+      "variant_2_mean_pp": -96.126
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "random",
+      "year": 2024,
+      "variant_1_mean_pp": -85.918,
+      "variant_2_mean_pp": -76.478
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "cmaes",
+      "year": 2020,
+      "variant_1_mean_pp": -61.468,
+      "variant_2_mean_pp": -60.816
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "cmaes",
+      "year": 2021,
+      "variant_1_mean_pp": -28.108,
+      "variant_2_mean_pp": -43.938
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "cmaes",
+      "year": 2022,
+      "variant_1_mean_pp": -78.8,
+      "variant_2_mean_pp": -72.62
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "cmaes",
+      "year": 2023,
+      "variant_1_mean_pp": -63.238,
+      "variant_2_mean_pp": -61.144
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "cmaes",
+      "year": 2024,
+      "variant_1_mean_pp": -74.908,
+      "variant_2_mean_pp": -67.972
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "tpe",
+      "year": 2020,
+      "variant_1_mean_pp": -59.59,
+      "variant_2_mean_pp": -53.282
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "tpe",
+      "year": 2021,
+      "variant_1_mean_pp": -50.676,
+      "variant_2_mean_pp": -47.142
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "tpe",
+      "year": 2022,
+      "variant_1_mean_pp": -94.25,
+      "variant_2_mean_pp": -92.18
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "tpe",
+      "year": 2023,
+      "variant_1_mean_pp": -65.71,
+      "variant_2_mean_pp": -64.278
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "tpe",
+      "year": 2024,
+      "variant_1_mean_pp": -57.288,
+      "variant_2_mean_pp": -58.344
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpei",
+      "year": 2020,
+      "variant_1_mean_pp": -33.846,
+      "variant_2_mean_pp": -39.408
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpei",
+      "year": 2021,
+      "variant_1_mean_pp": -12.928,
+      "variant_2_mean_pp": -13.65
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpei",
+      "year": 2022,
+      "variant_1_mean_pp": -33.918,
+      "variant_2_mean_pp": -40.008
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpei",
+      "year": 2023,
+      "variant_1_mean_pp": -30.426,
+      "variant_2_mean_pp": -34.908
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpei",
+      "year": 2024,
+      "variant_1_mean_pp": -13.324,
+      "variant_2_mean_pp": -20.584
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpucb",
+      "year": 2020,
+      "variant_1_mean_pp": 1.614,
+      "variant_2_mean_pp": -12.474
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpucb",
+      "year": 2021,
+      "variant_1_mean_pp": -10.05,
+      "variant_2_mean_pp": -23.704
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpucb",
+      "year": 2022,
+      "variant_1_mean_pp": -51.68,
+      "variant_2_mean_pp": -48.284
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpucb",
+      "year": 2023,
+      "variant_1_mean_pp": -20.76,
+      "variant_2_mean_pp": -23.126
+    },
+    {
+      "strategy": "EmperorPenguin",
+      "method": "gpucb",
+      "year": 2024,
+      "variant_1_mean_pp": -28.62,
+      "variant_2_mean_pp": -22.572
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "random",
+      "year": 2020,
+      "variant_1_mean_pp": -47.126,
+      "variant_2_mean_pp": -52.296
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "random",
+      "year": 2021,
+      "variant_1_mean_pp": -32.856,
+      "variant_2_mean_pp": -40.094
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "random",
+      "year": 2022,
+      "variant_1_mean_pp": -58.068,
+      "variant_2_mean_pp": -63.032
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "random",
+      "year": 2023,
+      "variant_1_mean_pp": -66.496,
+      "variant_2_mean_pp": -83.572
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "random",
+      "year": 2024,
+      "variant_1_mean_pp": -76.658,
+      "variant_2_mean_pp": -71.678
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "cmaes",
+      "year": 2020,
+      "variant_1_mean_pp": -73.662,
+      "variant_2_mean_pp": -67.628
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "cmaes",
+      "year": 2021,
+      "variant_1_mean_pp": -42.842,
+      "variant_2_mean_pp": -57.922
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "cmaes",
+      "year": 2022,
+      "variant_1_mean_pp": -63.988,
+      "variant_2_mean_pp": -59.794
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "cmaes",
+      "year": 2023,
+      "variant_1_mean_pp": -56.146,
+      "variant_2_mean_pp": -67.67
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "cmaes",
+      "year": 2024,
+      "variant_1_mean_pp": -82.438,
+      "variant_2_mean_pp": -73.132
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "tpe",
+      "year": 2020,
+      "variant_1_mean_pp": -15.572,
+      "variant_2_mean_pp": -21.332
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "tpe",
+      "year": 2021,
+      "variant_1_mean_pp": -44.758,
+      "variant_2_mean_pp": -43.832
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "tpe",
+      "year": 2022,
+      "variant_1_mean_pp": -57.63,
+      "variant_2_mean_pp": -55.772
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "tpe",
+      "year": 2023,
+      "variant_1_mean_pp": -59.484,
+      "variant_2_mean_pp": -57.618
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "tpe",
+      "year": 2024,
+      "variant_1_mean_pp": -57.86,
+      "variant_2_mean_pp": -68.366
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpei",
+      "year": 2020,
+      "variant_1_mean_pp": -15.296,
+      "variant_2_mean_pp": -16.072
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpei",
+      "year": 2021,
+      "variant_1_mean_pp": -14.442,
+      "variant_2_mean_pp": -24.278
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpei",
+      "year": 2022,
+      "variant_1_mean_pp": -30.406,
+      "variant_2_mean_pp": -18.642
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpei",
+      "year": 2023,
+      "variant_1_mean_pp": -38.348,
+      "variant_2_mean_pp": -33.066
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpei",
+      "year": 2024,
+      "variant_1_mean_pp": -40.668,
+      "variant_2_mean_pp": -36.34
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpucb",
+      "year": 2020,
+      "variant_1_mean_pp": -6.35,
+      "variant_2_mean_pp": 8.974
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpucb",
+      "year": 2021,
+      "variant_1_mean_pp": -11.086,
+      "variant_2_mean_pp": -29.202
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpucb",
+      "year": 2022,
+      "variant_1_mean_pp": -25.944,
+      "variant_2_mean_pp": -37.778
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpucb",
+      "year": 2023,
+      "variant_1_mean_pp": 1.56,
+      "variant_2_mean_pp": -24.902
+    },
+    {
+      "strategy": "GentooPenguin",
+      "method": "gpucb",
+      "year": 2024,
+      "variant_1_mean_pp": 11.502,
+      "variant_2_mean_pp": -20.306
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "random",
+      "year": 2020,
+      "variant_1_mean_pp": -56.99,
+      "variant_2_mean_pp": -47.732
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "random",
+      "year": 2021,
+      "variant_1_mean_pp": -26.81,
+      "variant_2_mean_pp": -34.512
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "random",
+      "year": 2022,
+      "variant_1_mean_pp": -55.904,
+      "variant_2_mean_pp": -62.416
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "random",
+      "year": 2023,
+      "variant_1_mean_pp": -65.374,
+      "variant_2_mean_pp": -60.728
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "random",
+      "year": 2024,
+      "variant_1_mean_pp": -70.414,
+      "variant_2_mean_pp": -73.668
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "cmaes",
+      "year": 2020,
+      "variant_1_mean_pp": -20.55,
+      "variant_2_mean_pp": -39.016
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "cmaes",
+      "year": 2021,
+      "variant_1_mean_pp": -27.542,
+      "variant_2_mean_pp": -23.856
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "cmaes",
+      "year": 2022,
+      "variant_1_mean_pp": -51.44,
+      "variant_2_mean_pp": -54.064
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "cmaes",
+      "year": 2023,
+      "variant_1_mean_pp": -79.722,
+      "variant_2_mean_pp": -75.95
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "cmaes",
+      "year": 2024,
+      "variant_1_mean_pp": -63.356,
+      "variant_2_mean_pp": -67.754
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "tpe",
+      "year": 2020,
+      "variant_1_mean_pp": -43.844,
+      "variant_2_mean_pp": -50.282
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "tpe",
+      "year": 2021,
+      "variant_1_mean_pp": -27.382,
+      "variant_2_mean_pp": -25.112
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "tpe",
+      "year": 2022,
+      "variant_1_mean_pp": -63.174,
+      "variant_2_mean_pp": -55.98
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "tpe",
+      "year": 2023,
+      "variant_1_mean_pp": -48.114,
+      "variant_2_mean_pp": -60.548
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "tpe",
+      "year": 2024,
+      "variant_1_mean_pp": -60.8,
+      "variant_2_mean_pp": -62.18
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpei",
+      "year": 2020,
+      "variant_1_mean_pp": -8.76,
+      "variant_2_mean_pp": -33.504
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpei",
+      "year": 2021,
+      "variant_1_mean_pp": -8.054,
+      "variant_2_mean_pp": -21.13
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpei",
+      "year": 2022,
+      "variant_1_mean_pp": -32.258,
+      "variant_2_mean_pp": -39.448
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpei",
+      "year": 2023,
+      "variant_1_mean_pp": -35.016,
+      "variant_2_mean_pp": -42.826
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpei",
+      "year": 2024,
+      "variant_1_mean_pp": -25.152,
+      "variant_2_mean_pp": -14.65
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpucb",
+      "year": 2020,
+      "variant_1_mean_pp": -12.726,
+      "variant_2_mean_pp": -5.89
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpucb",
+      "year": 2021,
+      "variant_1_mean_pp": -5.562,
+      "variant_2_mean_pp": -14.476
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpucb",
+      "year": 2022,
+      "variant_1_mean_pp": -26.326,
+      "variant_2_mean_pp": -48.76
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpucb",
+      "year": 2023,
+      "variant_1_mean_pp": -33.778,
+      "variant_2_mean_pp": -66.046
+    },
+    {
+      "strategy": "RockhopperPenguin",
+      "method": "gpucb",
+      "year": 2024,
+      "variant_1_mean_pp": 1.874,
+      "variant_2_mean_pp": -28.208
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "organized_at_utc": "2026-11-21T16:31:36.623181+00:00",
+  "previous_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Done_usefull/167OOF_ALL_RUNS_TC1.0_TS167",
+  "current_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167",
+  "previous_location_is_compatibility_symlink": true,
+  "archived_configuration": {
+    "training_steps": 167,
+    "training_subset_months": 3,
+    "seed": 55,
+    "completed_runs": 25
+  },
+  "parent_configuration": {
+    "training_steps": 167,
+    "training_subset_months": 9,
+    "seeds": [
+      11,
+      22
+    ],
+    "completed_runs": 50
+  },
+  "table_grouping": "Parent performance tables combine all completed runs for seeds 11, 22, and 55, including the 3-month RS55 results, as requested by the user.",
+  "preserved_files": 617,
+  "verified_metrics_sha256": {
+    "Year2023/RS_55/MR_2023_broad_cmaes_167_RS_55/artifacts/json/metrics_summary.json": "fdd11fdfe9158a2216a5c46cbb5b5b503935be15da6ed45fda75e7e4a3ffe3d0",
+    "Year2023/RS_55/MR_2023_broad_gpei_167_RS_55/artifacts/json/metrics_summary.json": "a084b7b1efb36964952d6590dfb065f067868616fd49ccb9319553456c5fae15",
+    "Year2023/RS_55/MR_2023_broad_random_167_RS_55/artifacts/json/metrics_summary.json": "d7112d9ae040576a6dd6c7a1a812c7f93fa6c4777edc1a334d9178aa4f52ca5a",
+    "Year2023/RS_55/MR_2023_broad_gpucb_167_RS_55/artifacts/json/metrics_summary.json": "82efcf24edc948231e17981f8bf786b050802b0480fa72543582f6af844a6faf",
+    "Year2023/RS_55/MR_2023_broad_tpe_167_RS_55/artifacts/json/metrics_summary.json": "d507cc57df1b18166e646aea0556d0adfa97a6d57903cda0e0789b74ac180231",
+    "Year2024/RS_55/MR_2024_broad_gpei_167_RS_55/artifacts/json/metrics_summary.json": "23be67f06f49cb6ed2caaa4fb25b78e367d8bf2fd997b09ce7173185dfea8578",
+    "Year2024/RS_55/MR_2024_broad_random_167_RS_55/artifacts/json/metrics_summary.json": "94889f1a8ec79b4ec96b8327e7b7ff72f1f66e8b1acaa31820d824a089a2a211",
+    "Year2024/RS_55/MR_2024_broad_tpe_167_RS_55/artifacts/json/metrics_summary.json": "29136da9a20080e058c5584d8bf6b8a04b04c69a7cd9158c2f61c4f904eb2ddf",
+    "Year2024/RS_55/MR_2024_broad_cmaes_167_RS_55/artifacts/json/metrics_summary.json": "72f6badc641b6556e84b7f369992e24891df5dddd70ba7e586ab5d3d7078b8de",
+    "Year2024/RS_55/MR_2024_broad_gpucb_167_RS_55/artifacts/json/metrics_summary.json": "840efbb0459d9dc29f17eba27078b86fe19ae8eb0c8cf4e71b700585dd246f53",
+    "Year2020/RS_55/MR_2020_broad_gpei_167_RS_55/artifacts/json/metrics_summary.json": "76a843717111296583f10cdbccb1bb5556390346a1373ba721ddd6d5e234a434",
+    "Year2020/RS_55/MR_2020_broad_random_167_RS_55/artifacts/json/metrics_summary.json": "f98d08d4478483271ff958b3b5cd12cfdabd9e400770e5b20ab732f78e934111",
+    "Year2020/RS_55/MR_2020_broad_tpe_167_RS_55/artifacts/json/metrics_summary.json": "7b0b6629b11ec3de4672fa696fefc807d8b16c41b626b86f5ec09cdcf3ee0a51",
+    "Year2020/RS_55/MR_2020_broad_cmaes_167_RS_55/artifacts/json/metrics_summary.json": "cf3207299788477125a53aee50056da21f6a0842b060a96551f217d8add485fb",
+    "Year2020/RS_55/MR_2020_broad_gpucb_167_RS_55/artifacts/json/metrics_summary.json": "c0766a8240babb8f7837d6fba9be296b94ec11e102abb6b21c275a928f89e462",
+    "Year2021/RS_55/MR_2021_broad_random_167_RS_55/artifacts/json/metrics_summary.json": "f1e19a630bbb9ea9f2a3b036e1746287e82218d736a05fad1e919aadce494a48",
+    "Year2021/RS_55/MR_2021_broad_gpucb_167_RS_55/artifacts/json/metrics_summary.json": "1efac5bcaa8e3aece974cba7ebedae6322417ec5626cf3b1512d19e597a44a1f",
+    "Year2021/RS_55/MR_2021_broad_cmaes_167_RS_55/artifacts/json/metrics_summary.json": "42d1fd04c449d5b90d6723f0055c450c1cfeda5deb953ccf9546eca8ca57f5bf",
+    "Year2021/RS_55/MR_2021_broad_gpei_167_RS_55/artifacts/json/metrics_summary.json": "23fdcb8b61a88c6ed036e4100e5edea01934a102d916655703fcffa2afa5193e",
+    "Year2021/RS_55/MR_2021_broad_tpe_167_RS_55/artifacts/json/metrics_summary.json": "72816cd93d84604408db3db4972bdeb96fe8a73147861c63aa8cee1bc61b876f",
+    "Year2022/RS_55/MR_2022_broad_gpucb_167_RS_55/artifacts/json/metrics_summary.json": "1f690874cbbfeb04dbebcb2fbd60d89d41708aebbcb6cd6d819d5733f2dd85da",
+    "Year2022/RS_55/MR_2022_broad_cmaes_167_RS_55/artifacts/json/metrics_summary.json": "582abf0282ff3363608067755f265f728e1dc0fb47df1d0e3008e6a5e685e468",
+    "Year2022/RS_55/MR_2022_broad_tpe_167_RS_55/artifacts/json/metrics_summary.json": "998bb50f9a6ae1e34374d7807d52a6ef1ebf78fa0eb319796f3d21eb10825f6f",
+    "Year2022/RS_55/MR_2022_broad_random_167_RS_55/artifacts/json/metrics_summary.json": "4ebbcce8c90e6f1d22749b6bd63373f775c1a233f8abec2dc68766c055c75fe9",
+    "Year2022/RS_55/MR_2022_broad_gpei_167_RS_55/artifacts/json/metrics_summary.json": "1d9c704828cf1e5a954d0fccef4f43d4bfe72d5d2d381bd21b17010b9551c16c"
+  },
+  "merged_at_utc": "2026-11-21T16:57:32.098079+00:00",
+  "previous_archive_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/3_months",
+  "archive_retained_as_compatibility_view": true,
+  "current_run_layout": "Year{year}/RS_55/{original_run_name}",
+  "combined_configuration": {
+    "training_steps": 167,
+    "completed_runs": 75,
+    "seeds": [
+      11,
+      22,
+      55
+    ],
+    "training_subset_months_by_seed": {
+      "11": 9,
+      "22": 9,
+      "55": 3
+    }
+  },
+  "seed_folder_moves": [
+    {
+      "previous_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/3_months/Year2020/RS_55",
+      "current_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/Year2020/RS_55",
+      "previous_location_is_compatibility_symlink": true
+    },
+    {
+      "previous_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/3_months/Year2021/RS_55",
+      "current_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/Year2021/RS_55",
+      "previous_location_is_compatibility_symlink": true
+    },
+    {
+      "previous_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/3_months/Year2022/RS_55",
+      "current_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/Year2022/RS_55",
+      "previous_location_is_compatibility_symlink": true
+    },
+    {
+      "previous_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/3_months/Year2023/RS_55",
+      "current_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/Year2023/RS_55",
+      "previous_location_is_compatibility_symlink": true
+    },
+    {
+      "previous_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/3_months/Year2024/RS_55",
+      "current_location": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/Fixed_Month_GP_1.0_TS167/Year2024/RS_55",
+      "previous_location_is_compatibility_symlink": true
+    }
+  ]
+}

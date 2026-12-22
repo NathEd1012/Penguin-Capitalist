@@ -1,0 +1,13 @@
+strategy,variant,year,method,metric,n,expected_n,mean,sample_variance,standard_error,mean_buy_trades,buy_count_n,included_seeds,missing_seeds
+EmperorPenguin,1,2024,gpei,return_pct,1,1,-34.35,,,5436,1,42,
+EmperorPenguin,1,2024,gpucb,return_pct,1,1,-30.08,,,3879,1,42,
+EmperorPenguin,2,2024,gpei,return_pct,1,1,-36.78,,,3816,1,42,
+EmperorPenguin,2,2024,gpucb,return_pct,1,1,-28.85,,,3922,1,42,
+GentooPenguin,1,2024,gpei,return_pct,1,1,-50.77,,,9988,1,42,
+GentooPenguin,1,2024,gpucb,return_pct,1,1,-28.58,,,3972,1,42,
+GentooPenguin,2,2024,gpei,return_pct,1,1,-53.64,,,3760,1,42,
+GentooPenguin,2,2024,gpucb,return_pct,1,1,-22.14,,,3901,1,42,
+RockhopperPenguin,1,2024,gpei,return_pct,1,1,-99.65,,,71062,1,42,
+RockhopperPenguin,1,2024,gpucb,return_pct,1,1,-100.0,,,51600,1,42,
+RockhopperPenguin,2,2024,gpei,return_pct,1,1,-100.0,,,51600,1,42,
+RockhopperPenguin,2,2024,gpucb,return_pct,1,1,0.0,,,0,1,42,
