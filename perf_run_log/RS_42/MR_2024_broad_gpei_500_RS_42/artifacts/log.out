@@ -1,0 +1,715 @@
+/var/spool/slurm/job15822813/slurm_script: line 102: /home/hd/hd_hd/hd_qp268/venvPeng/bin/activate: No such file or directory
+
+[notice] A new release of pip is available: 24.3.1 -> 26.3
+[notice] To update, run: pip3 install --upgrade pip
+
+================================================================================
+PENGUIN CAPITALIST - HISTORICAL BACKTEST
+CURRENT DATE AND TIME: 2026-11-11 20:36:52 CET
+================================================================================
+
+================================================================================
+BACKTEST CONFIGURATION
+================================================================================
+Start Time (UTC):  2025-01-01 00:00:00+00:00
+End Time (UTC):    2026-07-01 00:00:00+00:00
+Binning:           1m
+Trading Session:   extended
+Minimum Signal Coverage: 50% in every indicator window
+
+PORTFOLIO CONFIGURATION
+Initial Capital:   $100,000.00
+Transaction Cost:  $1.00
+Symbol List:       LIST_5
+Symbols:           318
+================================================================================
+
+================================================================================
+TRAINING CONFIGURATION
+================================================================================
+Training Step Enabled: true
+Training Relative To:  SPY
+Training Steps:        500
+Training Sample:       50 stocks x 3 month(s)
+Training Transaction Cost: $1.00
+Minimum Buy Trades:   20 (linear penalty up to 1.5x capital below this)
+Maximum Period:       360
+T_PLUS_X (bars):      1
+Training Seed:         42
+Parameter Search:      bayesian_rand
+Parameter Range Set:   broad
+Bayesian Sampler:      gp
+Acquisition Function:  ei
+UCB Kappa:             2.0
+Search Warmup Trials:  10
+Training Start (UTC):  2024-01-01 00:00:00+00:00
+Training End (UTC):    2024-10-01 00:00:00+00:00
+Validation Start (UTC): 2024-10-01 00:00:00+00:00
+Validation End (UTC):   2025-01-01 00:00:00+00:00
+Validation Candidates:   10
+Parameters Executed:     2
+================================================================================
+Step 1: Loading historical data from Alpaca...
+Fetching data for 324 symbols from 2023-12-31 07:20:00+00:00 to 2026-07-01 00:00:00+00:00...
+Loading/cleaning data:   0%|          | 0/324 [00:00<?, ?it/s]Loading/cleaning data:   1%|          | 4/324 [00:31<42:00,  7.88s/it]Loading/cleaning data:   1%|          | 4/324 [00:50<42:00,  7.88s/it]Loading/cleaning data:   3%|▎         | 11/324 [01:04<29:05,  5.58s/it]Loading/cleaning data:   3%|▎         | 11/324 [01:20<29:05,  5.58s/it]Loading/cleaning data:   5%|▍         | 15/324 [01:36<33:43,  6.55s/it]Loading/cleaning data:   5%|▍         | 15/324 [01:50<33:43,  6.55s/it]Loading/cleaning data:   6%|▌         | 19/324 [02:08<35:41,  7.02s/it]Loading/cleaning data:   6%|▌         | 19/324 [02:20<35:41,  7.02s/it]Loading/cleaning data:   8%|▊         | 25/324 [02:41<31:41,  6.36s/it]Loading/cleaning data:   8%|▊         | 25/324 [03:00<31:41,  6.36s/it]Loading/cleaning data:  10%|▉         | 31/324 [03:13<29:12,  5.98s/it]Loading/cleaning data:  10%|▉         | 31/324 [03:30<29:12,  5.98s/it]Loading/cleaning data:  12%|█▏        | 38/324 [03:45<25:49,  5.42s/it]Loading/cleaning data:  12%|█▏        | 38/324 [04:00<25:49,  5.42s/it]Loading/cleaning data:  14%|█▍        | 45/324 [04:15<23:21,  5.02s/it]Loading/cleaning data:  14%|█▍        | 45/324 [04:30<23:21,  5.02s/it]Loading/cleaning data:  16%|█▌        | 52/324 [04:45<21:43,  4.79s/it]Loading/cleaning data:  16%|█▌        | 52/324 [05:00<21:43,  4.79s/it]Loading/cleaning data:  18%|█▊        | 59/324 [05:17<20:43,  4.69s/it]Loading/cleaning data:  18%|█▊        | 59/324 [05:30<20:43,  4.69s/it]Loading/cleaning data:  20%|██        | 66/324 [05:49<20:06,  4.68s/it]Loading/cleaning data:  20%|██        | 66/324 [06:00<20:06,  4.68s/it]Loading/cleaning data:  23%|██▎       | 73/324 [06:19<19:05,  4.56s/it]Loading/cleaning data:  23%|██▎       | 73/324 [06:33<19:05,  4.56s/it]Loading/cleaning data:  24%|██▍       | 79/324 [06:52<19:41,  4.82s/it]Loading/cleaning data:  24%|██▍       | 79/324 [07:03<19:41,  4.82s/it]Loading/cleaning data:  27%|██▋       | 86/324 [07:23<18:29,  4.66s/it]Loading/cleaning data:  27%|██▋       | 86/324 [07:33<18:29,  4.66s/it]Loading/cleaning data:  29%|██▉       | 94/324 [07:54<16:51,  4.40s/it]Loading/cleaning data:  29%|██▉       | 94/324 [08:13<16:51,  4.40s/it]Loading/cleaning data:  31%|███       | 101/324 [08:24<16:16,  4.38s/it]Loading/cleaning data:  31%|███       | 101/324 [08:43<16:16,  4.38s/it]Loading/cleaning data:  34%|███▍      | 110/324 [08:58<14:54,  4.18s/it]Loading/cleaning data:  34%|███▍      | 110/324 [09:13<14:54,  4.18s/it]Loading/cleaning data:  36%|███▋      | 118/324 [09:32<14:20,  4.18s/it]Loading/cleaning data:  36%|███▋      | 118/324 [09:43<14:20,  4.18s/it]Loading/cleaning data:  39%|███▊      | 125/324 [10:02<14:01,  4.23s/it]Loading/cleaning data:  39%|███▊      | 125/324 [10:15<14:01,  4.23s/it]Loading/cleaning data:  41%|████      | 133/324 [10:34<13:09,  4.13s/it]Loading/cleaning data:  41%|████      | 133/324 [10:45<13:09,  4.13s/it]Loading/cleaning data:  44%|████▎     | 141/324 [11:05<12:25,  4.07s/it]Loading/cleaning data:  44%|████▎     | 141/324 [11:15<12:25,  4.07s/it]Loading/cleaning data:  46%|████▌     | 149/324 [11:37<11:47,  4.04s/it]Loading/cleaning data:  46%|████▌     | 149/324 [11:55<11:47,  4.04s/it]Loading/cleaning data:  49%|████▉     | 158/324 [12:10<10:52,  3.93s/it]Loading/cleaning data:  49%|████▉     | 158/324 [12:31<10:52,  3.93s/it]Loading/cleaning data:  51%|█████     | 165/324 [12:40<10:39,  4.02s/it]Loading/cleaning data:  51%|█████     | 165/324 [12:51<10:39,  4.02s/it]Loading/cleaning data:  53%|█████▎    | 173/324 [13:14<10:18,  4.10s/it]Loading/cleaning data:  53%|█████▎    | 173/324 [13:31<10:18,  4.10s/it]Loading/cleaning data:  56%|█████▌    | 181/324 [13:46<09:38,  4.05s/it]Loading/cleaning data:  56%|█████▌    | 181/324 [14:01<09:38,  4.05s/it]Loading/cleaning data:  58%|█████▊    | 189/324 [14:19<09:13,  4.10s/it]Loading/cleaning data:  58%|█████▊    | 189/324 [14:31<09:13,  4.10s/it]Loading/cleaning data:  61%|██████    | 197/324 [14:53<08:46,  4.15s/it]Loading/cleaning data:  61%|██████    | 197/324 [15:11<08:46,  4.15s/it]Loading/cleaning data:  63%|██████▎   | 205/324 [15:25<08:07,  4.09s/it]Loading/cleaning data:  63%|██████▎   | 205/324 [15:41<08:07,  4.09s/it]Loading/cleaning data:  65%|██████▌   | 211/324 [15:56<08:10,  4.34s/it]Loading/cleaning data:  65%|██████▌   | 211/324 [16:11<08:10,  4.34s/it]Loading/cleaning data:  68%|██████▊   | 219/324 [16:29<07:27,  4.26s/it]Loading/cleaning data:  68%|██████▊   | 219/324 [16:41<07:27,  4.26s/it]Loading/cleaning data:  70%|███████   | 227/324 [17:01<06:48,  4.21s/it]Loading/cleaning data:  70%|███████   | 227/324 [17:21<06:48,  4.21s/it]Loading/cleaning data:  73%|███████▎  | 235/324 [17:37<06:20,  4.27s/it]Loading/cleaning data:  73%|███████▎  | 235/324 [17:51<06:20,  4.27s/it]Loading/cleaning data:  75%|███████▍  | 242/324 [18:08<05:53,  4.32s/it]Loading/cleaning data:  75%|███████▍  | 242/324 [18:21<05:53,  4.32s/it]Loading/cleaning data:  77%|███████▋  | 248/324 [18:41<05:51,  4.62s/it]Loading/cleaning data:  77%|███████▋  | 248/324 [18:51<05:51,  4.62s/it]Loading/cleaning data:  79%|███████▊  | 255/324 [19:13<05:17,  4.60s/it]Loading/cleaning data:  79%|███████▊  | 255/324 [19:36<05:17,  4.60s/it]Loading/cleaning data:  81%|████████  | 261/324 [19:44<04:59,  4.75s/it]Loading/cleaning data:  81%|████████  | 261/324 [19:56<04:59,  4.75s/it]Loading/cleaning data:  83%|████████▎ | 269/324 [20:16<04:08,  4.52s/it]Loading/cleaning data:  83%|████████▎ | 269/324 [20:26<04:08,  4.52s/it]Loading/cleaning data:  85%|████████▌ | 277/324 [20:50<03:27,  4.41s/it]Loading/cleaning data:  85%|████████▌ | 277/324 [21:06<03:27,  4.41s/it]Loading/cleaning data:  88%|████████▊ | 286/324 [21:22<02:36,  4.13s/it]Loading/cleaning data:  88%|████████▊ | 286/324 [21:36<02:36,  4.13s/it]Loading/cleaning data:  90%|█████████ | 293/324 [21:53<02:09,  4.19s/it]Loading/cleaning data:  90%|█████████ | 293/324 [22:06<02:09,  4.19s/it]Loading/cleaning data:  93%|█████████▎| 300/324 [22:25<01:44,  4.33s/it]Loading/cleaning data:  93%|█████████▎| 300/324 [22:36<01:44,  4.33s/it]Loading/cleaning data:  94%|█████████▍| 305/324 [22:56<01:30,  4.75s/it]Loading/cleaning data:  94%|█████████▍| 305/324 [23:06<01:30,  4.75s/it]Loading/cleaning data:  97%|█████████▋| 313/324 [23:28<00:49,  4.46s/it]Loading/cleaning data:  97%|█████████▋| 313/324 [23:46<00:49,  4.46s/it]Loading/cleaning data:  98%|█████████▊| 318/324 [23:58<00:28,  4.83s/it]Loading/cleaning data:  98%|█████████▊| 318/324 [24:17<00:28,  4.83s/it]Loading/cleaning data: 100%|██████████| 324/324 [24:21<00:00,  4.51s/it]
+
+⚠️  DATA SPARSENESS WARNING:
+   Requested: 2023-12-31 07:20:00+00:00 to 2026-07-01 00:00:00+00:00
+   Actual:    2024-01-02 09:00:00+00:00 to 2026-06-30 23:59:00+00:00
+   (Using only the 598823 available timestamps)
+
+
+Step 2: Using prepared symbol eligibility...
+  Valid symbols: 316
+  Stale symbols (2): ADYEY, SGEN
+
+  Total bars across all symbols: 598823
+  Tradeable bars from configured start: 357606
+
+Step 3: Initializing 4 strategies
+  Done
+  Valid symbols: 316
+
+  Total bars across all symbols: 180256
+  Tradeable bars from configured start: 180256
+
+TRAINING CONFIGURATION
+Relative To:       SPY
+Training Steps:    500
+Training Sample:   50 stocks x 3 month(s)
+Training Cost:     $1.00
+Minimum Buys:      20 (linear penalty up to 1.5x capital below this)
+Maximum Period:    360
+T_PLUS_X (bars):   1
+Training Seed:     42
+================================================================================
+Memory-aware training parallelism: limiting workers to 5 (limit=230.0 GiB, estimated=40.0 GiB/worker, reserve=0%)
+Running 3 training strategies in 3 processes...
+  Training worker started EmperorPenguin (pid=3319982, rss=57607.6MiB)
+  Training worker started GentooPenguin (pid=3319983, rss=57607.5MiB)
+  Training worker started RockhopperPenguin (pid=3319984, rss=57607.6MiB)
+EmperorPenguin:   0%|          | 0/500 [00:00<?, ?it/s]GentooPenguin:   0%|          | 0/500 [00:00<?, ?it/s]RockhopperPenguin:   0%|          | 0/500 [00:00<?, ?it/s]GentooPenguin:  10%|█         | 50/500 [1:14:46<11:13:02, 89.74s/it, profit=-18915.20, buys=403]RockhopperPenguin:  10%|█         | 50/500 [1:20:17<12:02:41, 96.36s/it, profit=-4254.52, buys=170]EmperorPenguin:  10%|█         | 50/500 [1:31:05<13:39:53, 109.32s/it, profit=-6708.03, buys=85]GentooPenguin:  20%|██        | 100/500 [2:32:11<10:10:36, 91.59s/it, profit=-14791.73, buys=16]RockhopperPenguin:  20%|██        | 100/500 [2:35:38<10:19:04, 92.86s/it, profit=-7340.55, buys=80]EmperorPenguin:  20%|██        | 100/500 [3:00:18<11:59:52, 107.98s/it, profit=-5481.37, buys=10]RockhopperPenguin:  30%|███       | 150/500 [3:51:22<8:56:25, 91.96s/it, profit=-27428.42, buys=8588]GentooPenguin:  30%|███       | 150/500 [3:51:24<9:03:32, 93.18s/it, profit=-18369.29, buys=389]EmperorPenguin:  30%|███       | 150/500 [4:29:24<10:27:05, 107.50s/it, profit=-8503.37, buys=2145]RockhopperPenguin:  40%|████      | 200/500 [5:06:17<7:35:42, 91.14s/it, profit=-9188.07, buys=71]   GentooPenguin:  40%|████      | 200/500 [5:08:38<7:44:54, 92.98s/it, profit=-3914.02, buys=138] EmperorPenguin:  40%|████      | 200/500 [5:59:43<8:59:14, 107.85s/it, profit=-25853.81, buys=6872]RockhopperPenguin:  50%|█████     | 250/500 [6:20:54<6:17:20, 90.56s/it, profit=-24914.83, buys=5463]GentooPenguin:  50%|█████     | 250/500 [6:26:01<6:27:14, 92.94s/it, profit=-10317.97, buys=6] EmperorPenguin:  50%|█████     | 250/500 [7:31:04<7:32:01, 108.49s/it, profit=10593.43, buys=144]  RockhopperPenguin:  60%|██████    | 300/500 [7:36:08<5:01:33, 90.47s/it, profit=-12594.56, buys=59]  GentooPenguin:  60%|██████    | 300/500 [7:46:42<5:14:11, 94.26s/it, profit=-3295.86, buys=952]RockhopperPenguin:  70%|███████   | 350/500 [8:55:47<3:50:20, 92.14s/it, profit=-3921.34, buys=1171]EmperorPenguin:  60%|██████    | 300/500 [9:06:06<6:07:55, 110.38s/it, profit=-5797.33, buys=7]  GentooPenguin:  70%|███████   | 350/500 [9:09:49<4:00:07, 96.05s/it, profit=-4362.81, buys=1229]RockhopperPenguin:  80%|████████  | 400/500 [10:10:30<2:32:15, 91.35s/it, profit=-57722.74, buys=4584]GentooPenguin:  80%|████████  | 400/500 [10:28:20<2:39:06, 95.47s/it, profit=-67795.91, buys=57912]EmperorPenguin:  70%|███████   | 350/500 [10:35:19<4:33:13, 109.29s/it, profit=-18609.73, buys=1101]RockhopperPenguin:  90%|█████████ | 450/500 [11:26:01<1:15:56, 91.13s/it, profit=-4471.53, buys=1424] GentooPenguin:  90%|█████████ | 450/500 [11:43:33<1:18:11, 93.84s/it, profit=-290.60, buys=31]     EmperorPenguin:  80%|████████  | 400/500 [12:06:42<3:02:20, 109.41s/it, profit=-4819.97, buys=296]  RockhopperPenguin: 100%|██████████| 500/500 [12:38:10<00:00, 89.72s/it, profit=-10809.44, buys=96]                                                                                                       Training worker completed RockhopperPenguin
+  Training worker completed RockhopperPenguin; pending=2
+GentooPenguin: 100%|██████████| 500/500 [12:59:58<00:00, 93.18s/it, profit=-18615.77, buys=11]                                                                                                Training worker completed GentooPenguin
+  Training worker completed GentooPenguin; pending=1
+EmperorPenguin:  90%|█████████ | 450/500 [13:37:56<1:31:11, 109.43s/it, profit=-8810.37, buys=816]EmperorPenguin: 100%|██████████| 500/500 [15:08:31<00:00, 109.21s/it, profit=3376.76, buys=1478]                                                                                                    Training worker completed EmperorPenguin
+  Training worker completed EmperorPenguin; pending=0
+Training Pareto PDF saved to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/trainable_penguin_pareto_front.pdf
+Training Pareto PDF saved to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/TrainingPareto.pdf
+
+Saved training parameters to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/json/trainable_penguin_training.json
+Saved trainable parameter log to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/json/trainable_penguin_parameter_log.json
+Saved trainable parameter delta report to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/trainable_penguin_parameter_delta.txt
+Saved training log to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/trainable_penguin_training.log
+Saved training Pareto PDF to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/trainable_penguin_pareto_front.pdf
+Saved filtered Pareto PDF to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/TrainingPareto.pdf
+Total training time: 15:08:52 (H:MM:SS)
+
+Trainable values selected at the end:
+  RockhopperPenguin: bb_period=100, bb_stddev=0.5, cooldown_bars=0, max_cash_fraction=0.2489, relative_performance_period=360, relative_performance_threshold=-0.1, rvol_period=10, rvol_threshold=1.0, stop_loss_pct=0.2, take_profit_pct=0.5, trend_entry_threshold=0.3403, trend_reversal_threshold=0.0, upper_band_buffer=-0.25
+  GentooPenguin: buy_rsi=26.6591, cooldown_bars=90, ker_entry_threshold=31.8444, ker_period=5, ker_reversal_threshold=24.2968, max_cash_fraction=0.45, relative_performance_period=258, relative_performance_threshold=-0.1, rsi_period=30, rvol_period=109, rvol_threshold=4.1442, sell_rsi=72.4083, stop_loss_pct=0.0739, take_profit_pct=0.1573
+  EmperorPenguin: bb_period=68, bb_stddev=4.0, buy_rsi=5.0, cooldown_bars=0, ker_entry_threshold=0.01, ker_period=50, ker_reversal_threshold=0.0, max_cash_fraction=0.5, relative_performance_period=360, relative_performance_threshold=-0.1, rsi_period=50, rvol_period=10, rvol_threshold=5.0, sell_rsi=100.0, stop_loss_pct=0.2, take_profit_pct=0.5, trend_entry_threshold=0.1, trend_reversal_threshold=1.0, upper_band_buffer=1.0
+
+Validation: evaluating 30 candidate(s) from 2024-10-01 00:00:00+00:00 to 2025-01-01 00:00:00+00:00...
+
+  Total bars across all symbols: 61323
+  Tradeable bars from configured start: 60961
+
+Step 3: Initializing 31 strategies
+  Done
+Memory-aware backtest parallelism: limiting workers to 5 (limit=230.0 GiB, estimated=40.0 GiB/worker, reserve=0%)
+
+Step 4: Running 31 strategies (5 parallel workers)
+  Strategy progress (10% steps):
+    pending=5 completed=0/31
+    strategy=EmperorPenguin__validation_252
+    strategy=EmperorPenguin__validation_248
+    SP500:  10% [0:00<0:04, 10083.61it/s]
+    strategy=SP500
+    SP500:  20% [0:00<0:03, 10142.30it/s]
+    strategy=EmperorPenguin__validation_250
+    SP500:  30% [0:01<0:03, 10163.76it/s]
+    strategy=EmperorPenguin__validation_258
+    SP500:  40% [0:02<0:03, 8744.85it/s]
+    SP500:  50% [0:02<0:02, 9000.13it/s]
+    SP500:  60% [0:03<0:02, 9240.25it/s]
+    SP500:  70% [0:03<0:01, 9492.92it/s]
+    SP500:  80% [0:04<0:01, 9695.78it/s]
+    SP500:  90% [0:04<0:00, 9844.92it/s]
+    SP500: 100% [0:04<0:00, 9963.48it/s]
+    1/31 complete
+    completed strategy=SP500 rss=56.7GiB
+    pending=5 completed=1/31
+    strategy=EmperorPenguin__validation_264
+    EmperorPenguin__validation_248:  10% [0:53<8:05, 113.68it/s]
+    EmperorPenguin__validation_248:  20% [1:48<7:14, 112.79it/s]
+    EmperorPenguin__validation_248:  30% [2:48<6:33, 109.02it/s]
+    EmperorPenguin__validation_248:  40% [3:45<5:37, 108.93it/s]
+    EmperorPenguin__validation_248:  50% [4:47<4:47, 106.81it/s]
+    EmperorPenguin__validation_248:  60% [5:49<3:53, 105.27it/s]
+    EmperorPenguin__validation_248:  70% [6:42<2:52, 106.54it/s]
+    EmperorPenguin__validation_248:  80% [7:43<1:55, 105.76it/s]
+    EmperorPenguin__validation_248:  90% [8:41<0:57, 105.89it/s]
+    EmperorPenguin__validation_248: 100% [9:35<0:00, 106.53it/s]
+    3/31 complete
+    EmperorPenguin__validation_250:  10% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  20% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  30% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  40% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  50% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  60% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  70% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  80% [9:26<1:02, 97.15it/s]
+    EmperorPenguin__validation_250:  90% [9:26<1:02, 97.15it/s]
+    completed strategy=EmperorPenguin__validation_248 rss=57.2GiB
+    completed strategy=EmperorPenguin__validation_258 rss=57.2GiB
+    pending=5 completed=3/31
+    strategy=EmperorPenguin__validation_348
+    strategy=EmperorPenguin__validation_354
+    completed strategy=EmperorPenguin__validation_252 rss=57.2GiB
+    completed strategy=EmperorPenguin__validation_264 rss=57.2GiB
+    pending=5 completed=4/31
+    strategy=EmperorPenguin__validation_471
+    EmperorPenguin__validation_250: 100% [9:26<1:02, 97.15it/s]
+    6/31 complete
+    EmperorPenguin__validation_252:  10% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  20% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  30% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  40% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  50% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  60% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  70% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  80% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252:  90% [10:08<0:00, 100.68it/s]
+    EmperorPenguin__validation_252: 100% [10:08<0:00, 100.68it/s]
+    6/31 complete
+    EmperorPenguin__validation_258:  10% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  20% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  30% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  40% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  50% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  60% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  70% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  80% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258:  90% [9:33<0:00, 106.84it/s]
+    EmperorPenguin__validation_258: 100% [9:33<0:00, 106.84it/s]
+    6/31 complete
+    EmperorPenguin__validation_264:  10% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  20% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  30% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  40% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  50% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  60% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  70% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  80% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264:  90% [8:56<0:59, 102.86it/s]
+    EmperorPenguin__validation_264: 100% [8:56<0:59, 102.86it/s]
+    6/31 complete
+    completed strategy=EmperorPenguin__validation_250 rss=57.2GiB
+    pending=5 completed=5/31
+    strategy=EmperorPenguin__validation_485
+    pending=5 completed=6/31
+    strategy=EmperorPenguin__validation_500
+    EmperorPenguin__validation_348:  10% [0:52<7:51, 116.99it/s]
+    EmperorPenguin__validation_348:  20% [1:45<7:02, 116.11it/s]
+    EmperorPenguin__validation_348:  30% [2:45<6:25, 111.37it/s]
+    EmperorPenguin__validation_348:  40% [3:41<5:31, 110.92it/s]
+    EmperorPenguin__validation_348:  50% [4:42<4:42, 108.38it/s]
+    EmperorPenguin__validation_348:  60% [5:45<3:50, 106.52it/s]
+    EmperorPenguin__validation_348:  70% [6:38<2:50, 107.62it/s]
+    EmperorPenguin__validation_348:  80% [7:39<1:54, 106.70it/s]
+    completed strategy=EmperorPenguin__validation_485 rss=57.2GiB
+    EmperorPenguin__validation_348:  90% [8:36<0:57, 106.77it/s]
+    pending=5 completed=7/31
+    strategy=GentooPenguin__validation_012
+    EmperorPenguin__validation_348: 100% [9:31<0:00, 107.36it/s]
+    8/31 complete
+    EmperorPenguin__validation_354:  10% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  20% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  30% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  40% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  50% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  60% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  70% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  80% [9:19<1:02, 98.44it/s]
+    EmperorPenguin__validation_354:  90% [9:19<1:02, 98.44it/s]
+    completed strategy=EmperorPenguin__validation_348 rss=57.2GiB
+    pending=5 completed=8/31
+    strategy=GentooPenguin__validation_027
+    completed strategy=EmperorPenguin__validation_471 rss=57.2GiB
+    pending=5 completed=9/31
+    EmperorPenguin__validation_354: 100% [9:19<1:02, 98.44it/s]
+    10/31 complete
+    EmperorPenguin__validation_471:  10% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  20% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  30% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  40% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  50% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  60% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  70% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  80% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471:  90% [9:35<0:00, 106.64it/s]
+    EmperorPenguin__validation_471: 100% [9:35<0:00, 106.64it/s]
+    10/31 complete
+    EmperorPenguin__validation_485:  10% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  20% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  30% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  40% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  50% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  60% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  70% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  80% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485:  90% [7:50<0:00, 130.33it/s]
+    EmperorPenguin__validation_485: 100% [7:50<0:00, 130.33it/s]
+    10/31 complete
+    EmperorPenguin__validation_500:  10% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  20% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  30% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  40% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  50% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  60% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  70% [8:40<2:10, 93.94it/s]
+    EmperorPenguin__validation_500:  80% [8:40<2:10, 93.94it/s]
+    completed strategy=EmperorPenguin__validation_354 rss=57.2GiB
+    strategy=GentooPenguin__validation_029
+    pending=5 completed=10/31
+    strategy=GentooPenguin__validation_256
+    EmperorPenguin__validation_500:  90% [9:44<1:04, 94.18it/s]
+    EmperorPenguin__validation_500: 100% [10:46<0:00, 94.50it/s]
+    completed strategy=EmperorPenguin__validation_500 rss=57.2GiB
+    11/31 complete
+    GentooPenguin__validation_012:  10% [2:25<3:37, 168.99it/s]
+    GentooPenguin__validation_012:  20% [2:25<3:37, 168.99it/s]
+    GentooPenguin__validation_012:  30% [2:25<3:37, 168.99it/s]
+    GentooPenguin__validation_012:  40% [2:25<3:37, 168.99it/s]
+    pending=5 completed=11/31
+    GentooPenguin__validation_012:  50% [3:05<3:05, 165.04it/s]
+    GentooPenguin__validation_012:  60% [3:45<2:30, 163.35it/s]
+    GentooPenguin__validation_012:  70% [4:20<1:51, 164.81it/s]
+    GentooPenguin__validation_012:  80% [4:59<1:14, 163.96it/s]
+    GentooPenguin__validation_012:  90% [5:35<0:37, 164.31it/s]
+    GentooPenguin__validation_012: 100% [6:10<0:00, 165.28it/s]
+    12/31 complete
+    GentooPenguin__validation_027:  10% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  20% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  30% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  40% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  50% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  60% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  70% [5:01<1:15, 162.66it/s]
+    GentooPenguin__validation_027:  80% [5:01<1:15, 162.66it/s]
+    completed strategy=GentooPenguin__validation_012 rss=57.2GiB
+    pending=5 completed=12/31
+    strategy=GentooPenguin__validation_269
+    GentooPenguin__validation_027:  90% [5:38<0:37, 162.67it/s]
+    GentooPenguin__validation_027: 100% [6:14<0:00, 163.46it/s]
+    13/31 complete
+    GentooPenguin__validation_029:  10% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  20% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  30% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  40% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  50% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  60% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  70% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  80% [5:44<0:38, 159.87it/s]
+    GentooPenguin__validation_029:  90% [5:44<0:38, 159.87it/s]
+    completed strategy=GentooPenguin__validation_027 rss=57.2GiB
+    pending=5 completed=13/31
+    strategy=GentooPenguin__validation_318
+    GentooPenguin__validation_029: 100% [6:21<0:00, 160.38it/s]
+    14/31 complete
+    GentooPenguin__validation_256:  10% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  20% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  30% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  40% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  50% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  60% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  70% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  80% [5:41<0:37, 161.66it/s]
+    GentooPenguin__validation_256:  90% [5:41<0:37, 161.66it/s]
+    completed strategy=GentooPenguin__validation_029 rss=57.2GiB
+    completed strategy=GentooPenguin__validation_256 rss=57.3GiB
+    pending=5 completed=14/31
+    GentooPenguin__validation_256: 100% [5:41<0:37, 161.66it/s]
+    15/31 complete
+    GentooPenguin__validation_269:  10% [1:12<4:51, 167.90it/s]
+    GentooPenguin__validation_269:  20% [1:12<4:51, 167.90it/s]
+    strategy=GentooPenguin__validation_401
+    pending=5 completed=15/31
+    GentooPenguin__validation_269:  30% [1:53<4:24, 162.04it/s]
+    GentooPenguin__validation_269:  40% [2:30<3:46, 162.21it/s]
+    GentooPenguin__validation_269:  50% [3:13<3:13, 158.15it/s]
+    GentooPenguin__validation_269:  60% [3:54<2:36, 156.77it/s]
+    GentooPenguin__validation_269:  70% [4:32<1:56, 157.55it/s]
+    GentooPenguin__validation_269:  80% [5:12<1:18, 156.85it/s]
+    GentooPenguin__validation_269:  90% [5:51<0:39, 156.96it/s]
+    GentooPenguin__validation_269: 100% [6:28<0:00, 157.69it/s]
+    16/31 complete
+    GentooPenguin__validation_318:  10% [4:48<3:12, 127.31it/s]
+    GentooPenguin__validation_318:  20% [4:48<3:12, 127.31it/s]
+    GentooPenguin__validation_318:  30% [4:48<3:12, 127.31it/s]
+    GentooPenguin__validation_318:  40% [4:48<3:12, 127.31it/s]
+    GentooPenguin__validation_318:  50% [4:48<3:12, 127.31it/s]
+    GentooPenguin__validation_318:  60% [4:48<3:12, 127.31it/s]
+    completed strategy=GentooPenguin__validation_269 rss=57.3GiB
+    GentooPenguin__validation_318:  70% [5:35<2:23, 127.64it/s]
+    pending=5 completed=16/31
+    strategy=GentooPenguin__validation_418
+    GentooPenguin__validation_318:  80% [6:25<1:36, 126.89it/s]
+    completed strategy=GentooPenguin__validation_401 rss=57.3GiB
+    GentooPenguin__validation_318:  90% [7:14<0:48, 126.83it/s]
+    pending=5 completed=17/31
+    strategy=GentooPenguin__validation_421
+    GentooPenguin__validation_318: 100% [8:02<0:00, 126.97it/s]
+    18/31 complete
+    GentooPenguin__validation_401:  10% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  20% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  30% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  40% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  50% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  60% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  70% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  80% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401:  90% [6:26<0:00, 158.63it/s]
+    GentooPenguin__validation_401: 100% [6:26<0:00, 158.63it/s]
+    18/31 complete
+    GentooPenguin__validation_418:  10% [2:11<3:17, 186.60it/s]
+    GentooPenguin__validation_418:  20% [2:11<3:17, 186.60it/s]
+    GentooPenguin__validation_418:  30% [2:11<3:17, 186.60it/s]
+    GentooPenguin__validation_418:  40% [2:11<3:17, 186.60it/s]
+    completed strategy=GentooPenguin__validation_318 rss=57.3GiB
+    strategy=GentooPenguin__validation_466
+    pending=5 completed=18/31
+    GentooPenguin__validation_418:  50% [2:48<2:48, 182.09it/s]
+    GentooPenguin__validation_418:  60% [3:25<2:17, 178.97it/s]
+    GentooPenguin__validation_418:  70% [3:57<1:41, 180.74it/s]
+    GentooPenguin__validation_418:  80% [4:33<1:08, 179.50it/s]
+    GentooPenguin__validation_418:  90% [5:07<0:34, 179.61it/s]
+    GentooPenguin__validation_418: 100% [5:39<0:00, 180.51it/s]
+    19/31 complete
+    GentooPenguin__validation_421:  10% [3:36<2:24, 169.71it/s]
+    GentooPenguin__validation_421:  20% [3:36<2:24, 169.71it/s]
+    GentooPenguin__validation_421:  30% [3:36<2:24, 169.71it/s]
+    GentooPenguin__validation_421:  40% [3:36<2:24, 169.71it/s]
+    GentooPenguin__validation_421:  50% [3:36<2:24, 169.71it/s]
+    GentooPenguin__validation_421:  60% [3:36<2:24, 169.71it/s]
+    completed strategy=GentooPenguin__validation_418 rss=57.3GiB
+    GentooPenguin__validation_421:  70% [4:10<1:47, 171.37it/s]
+    pending=5 completed=19/31
+    strategy=RockhopperPenguin__validation_019
+    GentooPenguin__validation_421:  80% [4:48<1:12, 169.87it/s]
+    GentooPenguin__validation_421:  90% [5:24<0:36, 169.96it/s]
+    GentooPenguin__validation_421: 100% [5:58<0:00, 170.97it/s]
+    20/31 complete
+    GentooPenguin__validation_466:  10% [4:31<1:56, 158.23it/s]
+    GentooPenguin__validation_466:  20% [4:31<1:56, 158.23it/s]
+    GentooPenguin__validation_466:  30% [4:31<1:56, 158.23it/s]
+    GentooPenguin__validation_466:  40% [4:31<1:56, 158.23it/s]
+    GentooPenguin__validation_466:  50% [4:31<1:56, 158.23it/s]
+    GentooPenguin__validation_466:  60% [4:31<1:56, 158.23it/s]
+    GentooPenguin__validation_466:  70% [4:31<1:56, 158.23it/s]
+    completed strategy=GentooPenguin__validation_421 rss=57.3GiB
+    pending=5 completed=20/31
+    GentooPenguin__validation_466:  80% [5:12<1:17, 157.24it/s]
+    strategy=RockhopperPenguin__validation_020
+    GentooPenguin__validation_466:  90% [5:50<0:38, 157.29it/s]
+    GentooPenguin__validation_466: 100% [6:28<0:00, 157.96it/s]
+    21/31 complete
+    RockhopperPenguin__validation_019:  10% [2:55<4:22, 139.40it/s]
+    RockhopperPenguin__validation_019:  20% [2:55<4:22, 139.40it/s]
+    RockhopperPenguin__validation_019:  30% [2:55<4:22, 139.40it/s]
+    RockhopperPenguin__validation_019:  40% [2:55<4:22, 139.40it/s]
+    completed strategy=GentooPenguin__validation_466 rss=57.3GiB
+    pending=5 completed=21/31
+    strategy=RockhopperPenguin__validation_024
+    RockhopperPenguin__validation_019:  50% [3:45<3:45, 135.53it/s]
+    RockhopperPenguin__validation_019:  60% [4:30<3:00, 135.46it/s]
+    RockhopperPenguin__validation_019:  70% [5:15<2:15, 135.57it/s]
+    RockhopperPenguin__validation_019:  80% [6:00<1:30, 135.62it/s]
+    RockhopperPenguin__validation_019:  90% [6:44<0:44, 135.80it/s]
+    RockhopperPenguin__validation_019: 100% [7:29<0:00, 136.00it/s]
+    22/31 complete
+    RockhopperPenguin__validation_020:  10% [5:16<2:15, 135.10it/s]
+    RockhopperPenguin__validation_020:  20% [5:16<2:15, 135.10it/s]
+    RockhopperPenguin__validation_020:  30% [5:16<2:15, 135.10it/s]
+    RockhopperPenguin__validation_020:  40% [5:16<2:15, 135.10it/s]
+    RockhopperPenguin__validation_020:  50% [5:16<2:15, 135.10it/s]
+    RockhopperPenguin__validation_020:  60% [5:16<2:15, 135.10it/s]
+    RockhopperPenguin__validation_020:  70% [5:16<2:15, 135.10it/s]
+    completed strategy=RockhopperPenguin__validation_019 rss=57.3GiB
+    pending=5 completed=22/31
+    strategy=RockhopperPenguin__validation_230
+    RockhopperPenguin__validation_020:  80% [6:01<1:30, 134.97it/s]
+    RockhopperPenguin__validation_020:  90% [6:47<0:45, 135.01it/s]
+    RockhopperPenguin__validation_020: 100% [7:31<0:00, 135.12it/s]
+    23/31 complete
+    RockhopperPenguin__validation_024:  10% [5:22<2:18, 132.67it/s]
+    RockhopperPenguin__validation_024:  20% [5:22<2:18, 132.67it/s]
+    RockhopperPenguin__validation_024:  30% [5:22<2:18, 132.67it/s]
+    RockhopperPenguin__validation_024:  40% [5:22<2:18, 132.67it/s]
+    RockhopperPenguin__validation_024:  50% [5:22<2:18, 132.67it/s]
+    RockhopperPenguin__validation_024:  60% [5:22<2:18, 132.67it/s]
+    RockhopperPenguin__validation_024:  70% [5:22<2:18, 132.67it/s]
+    completed strategy=RockhopperPenguin__validation_020 rss=57.3GiB
+    RockhopperPenguin__validation_024:  80% [6:08<1:32, 132.68it/s]
+    pending=5 completed=23/31
+    strategy=RockhopperPenguin__validation_263
+    RockhopperPenguin__validation_024:  90% [6:53<0:45, 132.89it/s]
+    RockhopperPenguin__validation_024: 100% [7:38<0:00, 133.11it/s]
+    24/31 complete
+    RockhopperPenguin__validation_230:  10% [2:43<4:05, 149.46it/s]
+    RockhopperPenguin__validation_230:  20% [2:43<4:05, 149.46it/s]
+    RockhopperPenguin__validation_230:  30% [2:43<4:05, 149.46it/s]
+    RockhopperPenguin__validation_230:  40% [2:43<4:05, 149.46it/s]
+    completed strategy=RockhopperPenguin__validation_024 rss=57.4GiB
+    strategy=RockhopperPenguin__validation_361
+    RockhopperPenguin__validation_230:  50% [3:30<3:30, 145.06it/s]
+    pending=5 completed=24/31
+    RockhopperPenguin__validation_230:  60% [4:13<2:49, 144.46it/s]
+    RockhopperPenguin__validation_230:  70% [4:56<2:06, 144.29it/s]
+    RockhopperPenguin__validation_230:  80% [5:39<1:24, 144.12it/s]
+    RockhopperPenguin__validation_230:  90% [6:20<0:42, 144.38it/s]
+    RockhopperPenguin__validation_230: 100% [7:01<0:00, 144.90it/s]
+    25/31 complete
+    RockhopperPenguin__validation_263:  10% [4:38<1:59, 154.09it/s]
+    RockhopperPenguin__validation_263:  20% [4:38<1:59, 154.09it/s]
+    RockhopperPenguin__validation_263:  30% [4:38<1:59, 154.09it/s]
+    RockhopperPenguin__validation_263:  40% [4:38<1:59, 154.09it/s]
+    RockhopperPenguin__validation_263:  50% [4:38<1:59, 154.09it/s]
+    RockhopperPenguin__validation_263:  60% [4:38<1:59, 154.09it/s]
+    RockhopperPenguin__validation_263:  70% [4:38<1:59, 154.09it/s]
+    completed strategy=RockhopperPenguin__validation_230 rss=57.4GiB
+    pending=5 completed=25/31
+    strategy=RockhopperPenguin__validation_371
+    RockhopperPenguin__validation_263:  80% [5:21<1:20, 152.69it/s]
+    RockhopperPenguin__validation_263:  90% [6:01<0:40, 152.76it/s]
+    RockhopperPenguin__validation_263: 100% [6:39<0:00, 153.61it/s]
+    26/31 complete
+    RockhopperPenguin__validation_361:  10% [4:37<1:58, 154.96it/s]
+    RockhopperPenguin__validation_361:  20% [4:37<1:58, 154.96it/s]
+    RockhopperPenguin__validation_361:  30% [4:37<1:58, 154.96it/s]
+    RockhopperPenguin__validation_361:  40% [4:37<1:58, 154.96it/s]
+    RockhopperPenguin__validation_361:  50% [4:37<1:58, 154.96it/s]
+    RockhopperPenguin__validation_361:  60% [4:37<1:58, 154.96it/s]
+    RockhopperPenguin__validation_361:  70% [4:37<1:58, 154.96it/s]
+    completed strategy=RockhopperPenguin__validation_263 rss=57.4GiB
+    RockhopperPenguin__validation_361:  80% [5:19<1:19, 153.79it/s]
+    pending=5 completed=26/31
+    strategy=RockhopperPenguin__validation_372
+    RockhopperPenguin__validation_361:  90% [5:58<0:39, 153.99it/s]
+    RockhopperPenguin__validation_361: 100% [6:36<0:00, 154.83it/s]
+    27/31 complete
+    RockhopperPenguin__validation_371:  10% [2:33<3:50, 159.71it/s]
+    RockhopperPenguin__validation_371:  20% [2:33<3:50, 159.71it/s]
+    RockhopperPenguin__validation_371:  30% [2:33<3:50, 159.71it/s]
+    RockhopperPenguin__validation_371:  40% [2:33<3:50, 159.71it/s]
+    completed strategy=RockhopperPenguin__validation_361 rss=57.4GiB
+    pending=4 completed=27/31
+    strategy=RockhopperPenguin__validation_437
+    RockhopperPenguin__validation_371:  50% [3:17<3:17, 155.60it/s]
+    RockhopperPenguin__validation_371:  60% [4:00<2:40, 152.91it/s]
+    RockhopperPenguin__validation_371:  70% [4:38<1:59, 154.04it/s]
+    RockhopperPenguin__validation_371:  80% [5:21<1:20, 152.46it/s]
+    RockhopperPenguin__validation_371:  90% [6:02<0:40, 152.10it/s]
+    RockhopperPenguin__validation_371: 100% [6:41<0:00, 152.78it/s]
+    28/31 complete
+    RockhopperPenguin__validation_372:  10% [4:39<1:59, 153.59it/s]
+    RockhopperPenguin__validation_372:  20% [4:39<1:59, 153.59it/s]
+    RockhopperPenguin__validation_372:  30% [4:39<1:59, 153.59it/s]
+    RockhopperPenguin__validation_372:  40% [4:39<1:59, 153.59it/s]
+    RockhopperPenguin__validation_372:  50% [4:39<1:59, 153.59it/s]
+    RockhopperPenguin__validation_372:  60% [4:39<1:59, 153.59it/s]
+    RockhopperPenguin__validation_372:  70% [4:39<1:59, 153.59it/s]
+    completed strategy=RockhopperPenguin__validation_371 rss=57.4GiB
+    pending=3 completed=28/31
+    strategy=RockhopperPenguin__validation_469
+    RockhopperPenguin__validation_372:  80% [5:22<1:20, 152.27it/s]
+    RockhopperPenguin__validation_372:  90% [6:02<0:40, 152.19it/s]
+    RockhopperPenguin__validation_372: 100% [6:41<0:00, 152.85it/s]
+    29/31 complete
+    RockhopperPenguin__validation_437:  10% [4:31<3:01, 134.87it/s]
+    RockhopperPenguin__validation_437:  20% [4:31<3:01, 134.87it/s]
+    RockhopperPenguin__validation_437:  30% [4:31<3:01, 134.87it/s]
+    RockhopperPenguin__validation_437:  40% [4:31<3:01, 134.87it/s]
+    RockhopperPenguin__validation_437:  50% [4:31<3:01, 134.87it/s]
+    RockhopperPenguin__validation_437:  60% [4:31<3:01, 134.87it/s]
+    completed strategy=RockhopperPenguin__validation_372 rss=57.4GiB
+    RockhopperPenguin__validation_437:  70% [5:16<2:15, 135.10it/s]
+    pending=2 completed=29/31
+    RockhopperPenguin__validation_437:  80% [6:02<1:30, 134.85it/s]
+    RockhopperPenguin__validation_437:  90% [6:47<0:45, 135.07it/s]
+    RockhopperPenguin__validation_437: 100% [7:31<0:00, 135.47it/s]
+    30/31 complete
+    RockhopperPenguin__validation_469:  10% [3:37<3:37, 140.44it/s]
+    RockhopperPenguin__validation_469:  20% [3:37<3:37, 140.44it/s]
+    RockhopperPenguin__validation_469:  30% [3:37<3:37, 140.44it/s]
+    RockhopperPenguin__validation_469:  40% [3:37<3:37, 140.44it/s]
+    RockhopperPenguin__validation_469:  50% [3:37<3:37, 140.44it/s]
+    completed strategy=RockhopperPenguin__validation_437 rss=57.4GiB
+    pending=1 completed=30/31
+    RockhopperPenguin__validation_469:  60% [4:23<2:55, 139.46it/s]
+    RockhopperPenguin__validation_469:  70% [5:06<2:11, 139.80it/s]
+    RockhopperPenguin__validation_469:  80% [5:50<1:27, 139.49it/s]
+    RockhopperPenguin__validation_469:  90% [6:33<0:43, 139.70it/s]
+    RockhopperPenguin__validation_469: 100% [7:16<0:00, 140.04it/s]
+    31/31 complete
+    completed strategy=RockhopperPenguin__validation_469 rss=57.4GiB
+  Parallel pool shutdown exceeded 30s; terminating 2 worker(s).
+Training Pareto PDF saved to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/ValidationPareto.pdf
+Memory-aware backtest parallelism: limiting workers to 5 (limit=230.0 GiB, estimated=40.0 GiB/worker, reserve=0%)
+
+Step 5: Running 7 strategies (5 parallel workers)
+  Strategy progress (10% steps):
+    pending=5 completed=0/7
+    strategy=EmperorPenguin
+    strategy=EmperorPenguin_500
+    strategy=GentooPenguin
+    strategy=GentooPenguin_269
+    strategy=SP500
+    SP500:  10% [0:03<0:27, 10500.08it/s]
+    SP500:  20% [0:06<0:24, 10545.29it/s]
+    SP500:  30% [0:09<0:21, 10577.05it/s]
+    SP500:  40% [0:12<0:18, 10470.94it/s]
+    SP500:  50% [0:15<0:15, 10413.52it/s]
+    SP500:  60% [0:18<0:12, 10384.89it/s]
+    SP500:  70% [0:21<0:09, 10420.76it/s]
+    SP500:  80% [0:24<0:06, 10442.67it/s]
+    SP500:  90% [0:27<0:03, 10459.83it/s]
+    SP500: 100% [0:31<0:00, 10474.02it/s]
+    completed strategy=SP500 rss=56.3GiB
+    1/7 complete
+    pending=5 completed=1/7
+    strategy=RockhopperPenguin
+    EmperorPenguin:  10% [6:04<54:40, 98.21it/s]
+    EmperorPenguin:  20% [12:13<48:53, 97.61it/s]
+    EmperorPenguin:  30% [18:17<42:41, 97.82it/s]
+    EmperorPenguin:  40% [24:22<36:33, 97.91it/s]
+    EmperorPenguin:  50% [30:20<30:20, 98.29it/s]
+    EmperorPenguin:  60% [36:46<24:30, 97.34it/s]
+    completed strategy=GentooPenguin rss=56.3GiB
+    pending=5 completed=2/7
+    strategy=RockhopperPenguin_019
+    completed strategy=GentooPenguin_269 rss=56.3GiB
+    pending=4 completed=3/7
+    EmperorPenguin:  70% [42:59<18:25, 97.13it/s]
+    completed strategy=RockhopperPenguin rss=58.8GiB
+    pending=3 completed=4/7
+    EmperorPenguin:  80% [49:32<12:22, 96.34it/s]
+    EmperorPenguin:  90% [56:12<6:14, 95.50it/s]
+    EmperorPenguin: 100% [1:02:56<0:00, 94.77it/s]
+    completed strategy=EmperorPenguin rss=56.3GiB
+    5/7 complete
+    EmperorPenguin_500:  10% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  20% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  30% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  40% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  50% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  60% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  70% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  80% [59:57<6:39, 89.51it/s]
+    EmperorPenguin_500:  90% [59:57<6:39, 89.51it/s]
+    pending=2 completed=5/7
+    EmperorPenguin_500: 100% [1:07:01<0:00, 88.96it/s]
+    completed strategy=EmperorPenguin_500 rss=56.3GiB
+    6/7 complete
+    GentooPenguin:  10% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  20% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  30% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  40% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  50% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  60% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  70% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  80% [36:41<0:00, 162.57it/s]
+    GentooPenguin:  90% [36:41<0:00, 162.57it/s]
+    GentooPenguin: 100% [36:41<0:00, 162.57it/s]
+    6/7 complete
+    GentooPenguin_269:  10% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  20% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  30% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  40% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  50% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  60% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  70% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  80% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269:  90% [41:48<0:00, 142.68it/s]
+    GentooPenguin_269: 100% [41:48<0:00, 142.68it/s]
+    6/7 complete
+    RockhopperPenguin:  10% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  20% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  30% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  40% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  50% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  60% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  70% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  80% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin:  90% [47:12<0:00, 126.30it/s]
+    RockhopperPenguin: 100% [47:12<0:00, 126.30it/s]
+    6/7 complete
+    RockhopperPenguin_019:  10% [27:35<18:23, 129.66it/s]
+    RockhopperPenguin_019:  20% [27:35<18:23, 129.66it/s]
+    RockhopperPenguin_019:  30% [27:35<18:23, 129.66it/s]
+    RockhopperPenguin_019:  40% [27:35<18:23, 129.66it/s]
+    RockhopperPenguin_019:  50% [27:35<18:23, 129.66it/s]
+    RockhopperPenguin_019:  60% [27:35<18:23, 129.66it/s]
+    pending=1 completed=6/7
+    RockhopperPenguin_019:  70% [32:18<13:50, 129.19it/s]
+    RockhopperPenguin_019:  80% [37:17<9:19, 127.88it/s]
+    RockhopperPenguin_019:  90% [42:21<4:42, 126.68it/s]
+    RockhopperPenguin_019: 100% [47:24<0:00, 125.74it/s]
+    completed strategy=RockhopperPenguin_019 rss=58.9GiB
+    7/7 complete
+
+run_backtest() returned; generating results...
+
+================================================================================
+RESULTS
+================================================================================
+
+====================================================================================================
+STRATEGY                                FINAL VALUE     RETURN %     TRADES     SHARPE
+====================================================================================================
+RockhopperPenguin                   $    149,902.72       49.90%        624       0.04
+SP500                               $    127,142.34       27.14%          2       0.03
+GentooPenguin                       $    112,576.93       12.58%       2121       0.02
+EmperorPenguin_500                  $    111,959.71       11.96%      24227       0.02
+RockhopperPenguin_019               $    105,946.50        5.95%       1523       0.01
+EmperorPenguin                      $     77,600.73      -22.40%       5918      -0.00
+GentooPenguin_269                   $     13,561.50      -86.44%      40235      -0.10
+====================================================================================================
+
+🏆 Best Performer: RockhopperPenguin
+   Final Value: $149,902.72
+   Return: 49.90%
+   Max Drawdown: -37.45%
+   Sharpe Ratio: 0.04
+
+
+Total run time: 18:37:43
+
+Saved results to:
+  Output:    /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts
+
+Skipping SMA artifact export (no sma folder requested)
+
+Generating visualization...
+📈 Saved capital curves plot to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/artifacts/capital_curves.png
+
+Generating PDF report...
+📄 Final report saved to /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/report.pdf
+
+✅ Backtest complete!
+
+Log saved to:  /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42
+  - report.pdf
+  - artifacts/capital_curves.png
+  - artifacts/json/curves_data.json
+  - artifacts/json/curve_timestamps.json
+  - artifacts/json/equity_jump_attribution.json
+  - artifacts/json/valuation_marks.json
+  - artifacts/json/metrics_summary.json
+  - artifacts/trades_log.txt
+  - artifacts/consistency_warnings.txt (if residual jumps)
+
+================================================================================
+Run archived in run_log
+Saved /gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpei_500_RS_42/Param_Evo.pdf

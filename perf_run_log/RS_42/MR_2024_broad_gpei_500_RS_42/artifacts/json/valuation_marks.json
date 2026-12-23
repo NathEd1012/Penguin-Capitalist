@@ -1,0 +1,30 @@
+{
+  "SP500": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  },
+  "GentooPenguin": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  },
+  "GentooPenguin_269": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  },
+  "RockhopperPenguin": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  },
+  "EmperorPenguin": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  },
+  "EmperorPenguin_500": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  },
+  "RockhopperPenguin_019": {
+    "timestamp": "2026-06-30T23:59:00+00:00",
+    "positions": {}
+  }
+}

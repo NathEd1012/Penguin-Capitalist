@@ -1,0 +1,288 @@
+{
+  "validation_start": "2024-10-01 00:00:00+00:00",
+  "validation_stop": "2025-01-01 00:00:00+00:00",
+  "validation_candidates": 10,
+  "parameters_executed": 2,
+  "minimum_buy_trades": 20,
+  "activity_penalty_max": 150000.0,
+  "selection": {
+    "EmperorPenguin": [
+      {
+        "params": {
+          "rsi_period": 44,
+          "buy_rsi": 17.424445111783534,
+          "sell_rsi": 74.97920443698506,
+          "bb_period": 60,
+          "bb_stddev": 3.522203859624698,
+          "upper_band_buffer": 0.18758853668757347,
+          "ker_period": 32,
+          "ker_reversal_threshold": 10.636607265150507,
+          "ker_entry_threshold": 45.97671299425366,
+          "trend_reversal_threshold": 0.3220161181723548,
+          "trend_entry_threshold": 0.6489222556358879,
+          "max_cash_fraction": 0.23922974586691365,
+          "stop_loss_pct": 0.041518902395546765,
+          "take_profit_pct": 0.3033069640053686,
+          "cooldown_bars": 26,
+          "relative_performance_period": 299,
+          "relative_performance_threshold": -0.05415200977269344,
+          "rvol_period": 61,
+          "rvol_threshold": 4.1589468931208895
+        },
+        "trial": 495,
+        "training_score": [
+          6157.469999999999,
+          -242,
+          -472
+        ],
+        "validation_score": [
+          -5297.4,
+          -1527,
+          -2996
+        ],
+        "activity_penalty": 0.0,
+        "validation_metrics": {
+          "total_return": -3040.19,
+          "return_pct": -3.04,
+          "max_drawdown": -11.42,
+          "sharpe_ratio": -0.02,
+          "total_trades": 2996,
+          "buy_trades": 1527,
+          "sell_trades": 1469,
+          "final_value": 96959.81,
+          "stale_position_count": 0,
+          "coverage_blocked_decisions": 2925211,
+          "coverage_blocked_orders": 0
+        },
+        "penguin_name": "EmperorPenguin"
+      },
+      {
+        "params": {
+          "rsi_period": 45,
+          "buy_rsi": 16.324507202878166,
+          "sell_rsi": 73.72172826592805,
+          "bb_period": 73,
+          "bb_stddev": 3.3881246310414994,
+          "upper_band_buffer": 0.09367796956884733,
+          "ker_period": 36,
+          "ker_reversal_threshold": 2.7524838955526816,
+          "ker_entry_threshold": 57.33203206699053,
+          "trend_reversal_threshold": 0.20217975050348808,
+          "trend_entry_threshold": 0.6120371278680553,
+          "max_cash_fraction": 0.21699776106578125,
+          "stop_loss_pct": 0.03169254699601876,
+          "take_profit_pct": 0.3418040789732759,
+          "cooldown_bars": 9,
+          "relative_performance_period": 297,
+          "relative_performance_threshold": -0.059873995836166864,
+          "rvol_period": 58,
+          "rvol_threshold": 4.5213447255843855
+        },
+        "trial": 432,
+        "training_score": [
+          14955.369999999999,
+          -87,
+          -169
+        ],
+        "validation_score": [
+          -13115.349999999999,
+          -682,
+          -1303
+        ],
+        "activity_penalty": 0.0,
+        "validation_metrics": {
+          "total_return": -10858.14,
+          "return_pct": -10.86,
+          "max_drawdown": -11.87,
+          "sharpe_ratio": -0.09,
+          "total_trades": 1303,
+          "buy_trades": 682,
+          "sell_trades": 621,
+          "final_value": 89141.86,
+          "stale_position_count": 0,
+          "coverage_blocked_decisions": 2914472,
+          "coverage_blocked_orders": 0
+        },
+        "penguin_name": "EmperorPenguin"
+      }
+    ],
+    "GentooPenguin": [
+      {
+        "params": {
+          "rsi_period": 48,
+          "buy_rsi": 29.54302600351426,
+          "sell_rsi": 90.55584987470598,
+          "ker_period": 31,
+          "ker_reversal_threshold": 13.837025085690211,
+          "ker_entry_threshold": 27.879313331226722,
+          "max_cash_fraction": 0.342482192235662,
+          "stop_loss_pct": 0.1065278440024509,
+          "take_profit_pct": 0.23958318376348034,
+          "cooldown_bars": 53,
+          "relative_performance_period": 267,
+          "relative_performance_threshold": -0.0785413392301217,
+          "rvol_period": 84,
+          "rvol_threshold": 3.060366459977715
+        },
+        "trial": 266,
+        "training_score": [
+          24022.33,
+          -817,
+          -1555
+        ],
+        "validation_score": [
+          -3805.7,
+          -4087,
+          -7801
+        ],
+        "activity_penalty": 0.0,
+        "validation_metrics": {
+          "total_return": -1548.49,
+          "return_pct": -1.55,
+          "max_drawdown": -13.5,
+          "sharpe_ratio": -0.0,
+          "total_trades": 7801,
+          "buy_trades": 4087,
+          "sell_trades": 3714,
+          "final_value": 98451.51,
+          "stale_position_count": 0,
+          "coverage_blocked_decisions": 2649599,
+          "coverage_blocked_orders": 1
+        },
+        "penguin_name": "GentooPenguin"
+      },
+      {
+        "params": {
+          "rsi_period": 46,
+          "buy_rsi": 24.031606331891684,
+          "sell_rsi": 67.86858183237632,
+          "ker_period": 27,
+          "ker_reversal_threshold": 20.193612690344604,
+          "ker_entry_threshold": 17.044438003355015,
+          "max_cash_fraction": 0.26175410170728103,
+          "stop_loss_pct": 0.09516929234708735,
+          "take_profit_pct": 0.18889033653216414,
+          "cooldown_bars": 60,
+          "relative_performance_period": 317,
+          "relative_performance_threshold": -0.05294030848277027,
+          "rvol_period": 113,
+          "rvol_threshold": 3.4463642007472415
+        },
+        "trial": 437,
+        "training_score": [
+          12337.349999999999,
+          -236,
+          -465
+        ],
+        "validation_score": [
+          -6589.6,
+          -1428,
+          -2817
+        ],
+        "activity_penalty": 0.0,
+        "validation_metrics": {
+          "total_return": -4332.39,
+          "return_pct": -4.33,
+          "max_drawdown": -13.85,
+          "sharpe_ratio": -0.02,
+          "total_trades": 2817,
+          "buy_trades": 1428,
+          "sell_trades": 1389,
+          "final_value": 95667.61,
+          "stale_position_count": 0,
+          "coverage_blocked_decisions": 3048282,
+          "coverage_blocked_orders": 0
+        },
+        "penguin_name": "GentooPenguin"
+      }
+    ],
+    "RockhopperPenguin": [
+      {
+        "params": {
+          "bb_period": 55,
+          "bb_stddev": 2.8435733398189127,
+          "upper_band_buffer": 0.43905050794481604,
+          "max_cash_fraction": 0.16464061743298836,
+          "stop_loss_pct": 0.10858902997680343,
+          "take_profit_pct": 0.1946804970627506,
+          "cooldown_bars": 63,
+          "relative_performance_period": 227,
+          "relative_performance_threshold": -0.053964630372067585,
+          "rvol_period": 76,
+          "rvol_threshold": 2.5336900508259896,
+          "trend_reversal_threshold": 0.2766475056249155,
+          "trend_entry_threshold": 0.6190692019387164
+        },
+        "trial": 61,
+        "training_score": [
+          2956.0499999999997,
+          -68,
+          -135
+        ],
+        "validation_score": [
+          1084.56,
+          -420,
+          -833
+        ],
+        "activity_penalty": 0.0,
+        "validation_metrics": {
+          "total_return": 3341.77,
+          "return_pct": 3.34,
+          "max_drawdown": -7.27,
+          "sharpe_ratio": 0.03,
+          "total_trades": 833,
+          "buy_trades": 420,
+          "sell_trades": 413,
+          "final_value": 103341.77,
+          "stale_position_count": 0,
+          "coverage_blocked_decisions": 2369316,
+          "coverage_blocked_orders": 0
+        },
+        "penguin_name": "RockhopperPenguin"
+      },
+      {
+        "params": {
+          "bb_period": 65,
+          "bb_stddev": 2.50562434485729,
+          "upper_band_buffer": 0.14839654075027148,
+          "max_cash_fraction": 0.17364176012839175,
+          "stop_loss_pct": 0.15059483175035754,
+          "take_profit_pct": 0.14377680919700758,
+          "cooldown_bars": 30,
+          "relative_performance_period": 299,
+          "relative_performance_threshold": -0.06602434472134268,
+          "rvol_period": 48,
+          "rvol_threshold": 3.046725142266905,
+          "trend_reversal_threshold": 0.19303666345237153,
+          "trend_entry_threshold": 0.49641034686175944
+        },
+        "trial": 22,
+        "training_score": [
+          4912.15,
+          -75,
+          -147
+        ],
+        "validation_score": [
+          -3831.9,
+          -531,
+          -1042
+        ],
+        "activity_penalty": 0.0,
+        "validation_metrics": {
+          "total_return": -1574.69,
+          "return_pct": -1.57,
+          "max_drawdown": -10.67,
+          "sharpe_ratio": -0.01,
+          "total_trades": 1042,
+          "buy_trades": 531,
+          "sell_trades": 511,
+          "final_value": 98425.31,
+          "stale_position_count": 0,
+          "coverage_blocked_decisions": 2925132,
+          "coverage_blocked_orders": 0
+        },
+        "penguin_name": "RockhopperPenguin"
+      }
+    ]
+  }
+}

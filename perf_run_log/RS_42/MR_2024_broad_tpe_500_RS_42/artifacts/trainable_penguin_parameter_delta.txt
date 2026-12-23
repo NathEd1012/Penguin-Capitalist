@@ -1,0 +1,54 @@
+Trainable parameter delta report generated at 2026-11-12T10:07:30.309254+00:00
+Format: initial -> after_training
+
+EmperorPenguin:
+  bb_period: 41 -> 14
+  bb_stddev: 1.2812 -> 2.8094
+  buy_rsi: 10.0099 -> 26.7874
+  cooldown_bars: 71 -> 49
+  ker_entry_threshold: 40.907 -> 67.5284
+  ker_period: 48 -> 25
+  ker_reversal_threshold: 40.7367 -> 9.7723
+  max_cash_fraction: 0.0559 -> 0.1292
+  relative_performance_period: 111 -> 241
+  relative_performance_threshold: 0.0074 -> -0.0933
+  rsi_period: 45 -> 43
+  rvol_period: 99 -> 33
+  rvol_threshold: 3.1798 -> 1.4883
+  sell_rsi: 87.0775 -> 95.1064
+  stop_loss_pct: 0.0542 -> 0.1119
+  take_profit_pct: 0.303 -> 0.4658
+  trend_entry_threshold: 0.1318 -> 1.0089
+  trend_reversal_threshold: 0.5905 -> 0.1579
+  upper_band_buffer: 0.6706 -> 0.3616
+
+GentooPenguin:
+  buy_rsi: 10.0099 -> 11.1065
+  cooldown_bars: 54 -> 35
+  ker_entry_threshold: 55.238 -> 24.5582
+  ker_period: 20 -> 8
+  ker_reversal_threshold: 12.2766 -> 14.3086
+  max_cash_fraction: 0.3416 -> 0.2328
+  relative_performance_period: 26 -> 225
+  relative_performance_threshold: -0.0955 -> -0.0622
+  rsi_period: 45 -> 32
+  rvol_period: 37 -> 20
+  rvol_threshold: 1.9306 -> 2.8812
+  sell_rsi: 87.0775 -> 73.0849
+  stop_loss_pct: 0.1795 -> 0.0741
+  take_profit_pct: 0.048 -> 0.4404
+
+RockhopperPenguin:
+  bb_period: 91 -> 92
+  bb_stddev: 0.8897 -> 3.1727
+  cooldown_bars: 94 -> 78
+  max_cash_fraction: 0.13 -> 0.1705
+  relative_performance_period: 289 -> 212
+  relative_performance_threshold: -0.087 -> -0.0879
+  rvol_period: 64 -> 11
+  rvol_threshold: 1.1271 -> 4.9597
+  stop_loss_pct: 0.0365 -> 0.1088
+  take_profit_pct: 0.0557 -> 0.403
+  trend_entry_threshold: 0.3327 -> 0.1201
+  trend_reversal_threshold: 0.0937 -> 0.9889
+  upper_band_buffer: 0.6769 -> 0.8103

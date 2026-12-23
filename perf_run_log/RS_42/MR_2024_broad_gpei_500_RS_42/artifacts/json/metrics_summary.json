@@ -1,0 +1,93 @@
+{
+  "SP500": {
+    "total_return": 27142.34,
+    "return_pct": 27.14,
+    "max_drawdown": -21.23,
+    "sharpe_ratio": 0.03,
+    "total_trades": 2,
+    "buy_trades": 1,
+    "sell_trades": 1,
+    "final_value": 127142.34,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 0,
+    "coverage_blocked_orders": 0
+  },
+  "GentooPenguin": {
+    "total_return": 12576.93,
+    "return_pct": 12.58,
+    "max_drawdown": -33.15,
+    "sharpe_ratio": 0.02,
+    "total_trades": 2121,
+    "buy_trades": 1139,
+    "sell_trades": 982,
+    "final_value": 112576.93,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 19899398,
+    "coverage_blocked_orders": 0
+  },
+  "GentooPenguin_269": {
+    "total_return": -86438.5,
+    "return_pct": -86.44,
+    "max_drawdown": -87.59,
+    "sharpe_ratio": -0.1,
+    "total_trades": 40235,
+    "buy_trades": 20748,
+    "sell_trades": 19487,
+    "final_value": 13561.5,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 15523325,
+    "coverage_blocked_orders": 1
+  },
+  "RockhopperPenguin": {
+    "total_return": 49902.72,
+    "return_pct": 49.9,
+    "max_drawdown": -37.45,
+    "sharpe_ratio": 0.04,
+    "total_trades": 624,
+    "buy_trades": 428,
+    "sell_trades": 196,
+    "final_value": 149902.72,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 8212178,
+    "coverage_blocked_orders": 1
+  },
+  "EmperorPenguin": {
+    "total_return": -22399.27,
+    "return_pct": -22.4,
+    "max_drawdown": -50.75,
+    "sharpe_ratio": -0.0,
+    "total_trades": 5918,
+    "buy_trades": 2988,
+    "sell_trades": 2930,
+    "final_value": 77600.73,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 17981107,
+    "coverage_blocked_orders": 1
+  },
+  "EmperorPenguin_500": {
+    "total_return": 11959.71,
+    "return_pct": 11.96,
+    "max_drawdown": -31.64,
+    "sharpe_ratio": 0.02,
+    "total_trades": 24227,
+    "buy_trades": 23137,
+    "sell_trades": 1090,
+    "final_value": 111959.71,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 10732032,
+    "coverage_blocked_orders": 3
+  },
+  "RockhopperPenguin_019": {
+    "total_return": 5946.5,
+    "return_pct": 5.95,
+    "max_drawdown": -38.38,
+    "sharpe_ratio": 0.01,
+    "total_trades": 1523,
+    "buy_trades": 1125,
+    "sell_trades": 398,
+    "final_value": 105946.5,
+    "stale_position_count": 0,
+    "coverage_blocked_decisions": 8746829,
+    "coverage_blocked_orders": 0
+  }
+}

@@ -1,0 +1,1606 @@
+{
+  "generated_at": "2026-11-12T10:07:30.203636+00:00",
+  "iterations": 500,
+  "subset_months": 3,
+  "subset_stocks": 50,
+  "relative_to": "SPY",
+  "benchmark_symbol": "SPY",
+  "training_transaction_cost": 1.0,
+  "minimum_buy_trades": 20,
+  "activity_penalty_max": 150000.0,
+  "t_plus_x": 1,
+  "trainable_strategies": {
+    "GentooPenguin": {
+      "initial_params": {
+        "rsi_period": 45,
+        "buy_rsi": 10.0099,
+        "sell_rsi": 87.0775,
+        "ker_period": 20,
+        "ker_reversal_threshold": 12.2766,
+        "ker_entry_threshold": 55.238,
+        "max_cash_fraction": 0.3416,
+        "stop_loss_pct": 0.1795,
+        "take_profit_pct": 0.048,
+        "cooldown_bars": 54,
+        "relative_performance_period": 26,
+        "relative_performance_threshold": -0.0955,
+        "rvol_period": 37,
+        "rvol_threshold": 1.9306
+      },
+      "best_params": {
+        "rsi_period": 32,
+        "buy_rsi": 11.1065,
+        "sell_rsi": 73.0849,
+        "ker_period": 8,
+        "ker_reversal_threshold": 14.3086,
+        "ker_entry_threshold": 24.5582,
+        "max_cash_fraction": 0.2328,
+        "stop_loss_pct": 0.0741,
+        "take_profit_pct": 0.4404,
+        "cooldown_bars": 35,
+        "relative_performance_period": 225,
+        "relative_performance_threshold": -0.0622,
+        "rvol_period": 20,
+        "rvol_threshold": 2.8812
+      },
+      "best_metrics": {
+        "total_return": 1189.55,
+        "return_pct": 1.19,
+        "max_drawdown": -3.8,
+        "sharpe_ratio": 0.02,
+        "total_trades": 74,
+        "buy_trades": 37,
+        "sell_trades": 37,
+        "final_value": 101189.55,
+        "stale_position_count": 0,
+        "coverage_blocked_decisions": 367436,
+        "coverage_blocked_orders": 0
+      },
+      "best_score": [
+        707.73,
+        -37,
+        -74
+      ],
+      "validation_params": [
+        {
+          "trial": 9,
+          "params": {
+            "rsi_period": 32,
+            "buy_rsi": 11.1065,
+            "sell_rsi": 73.0849,
+            "ker_period": 8,
+            "ker_reversal_threshold": 14.3086,
+            "ker_entry_threshold": 24.5582,
+            "max_cash_fraction": 0.2328,
+            "stop_loss_pct": 0.0741,
+            "take_profit_pct": 0.4404,
+            "cooldown_bars": 35,
+            "relative_performance_period": 225,
+            "relative_performance_threshold": -0.0622,
+            "rvol_period": 20,
+            "rvol_threshold": 2.8812
+          },
+          "metrics": {
+            "total_return": 1189.55,
+            "return_pct": 1.19,
+            "max_drawdown": -3.8,
+            "sharpe_ratio": 0.02,
+            "total_trades": 74,
+            "buy_trades": 37,
+            "sell_trades": 37,
+            "final_value": 101189.55,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 367436,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            707.73,
+            -37,
+            -74
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 11,
+          "params": {
+            "rsi_period": 20,
+            "buy_rsi": 12.5311,
+            "sell_rsi": 72.547,
+            "ker_period": 18,
+            "ker_reversal_threshold": 5.1921,
+            "ker_entry_threshold": 43.6697,
+            "max_cash_fraction": 0.0612,
+            "stop_loss_pct": 0.0372,
+            "take_profit_pct": 0.1905,
+            "cooldown_bars": 76,
+            "relative_performance_period": 325,
+            "relative_performance_threshold": -0.028,
+            "rvol_period": 30,
+            "rvol_threshold": 3.5536
+          },
+          "metrics": {
+            "total_return": 4214.97,
+            "return_pct": 4.21,
+            "max_drawdown": -2.96,
+            "sharpe_ratio": 0.07,
+            "total_trades": 787,
+            "buy_trades": 411,
+            "sell_trades": 376,
+            "final_value": 104214.97,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 485199,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            570.2500000000005,
+            -411,
+            -787
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 343,
+          "params": {
+            "rsi_period": 28,
+            "buy_rsi": 7.6559,
+            "sell_rsi": 55.7354,
+            "ker_period": 10,
+            "ker_reversal_threshold": 15.5555,
+            "ker_entry_threshold": 60.8637,
+            "max_cash_fraction": 0.0606,
+            "stop_loss_pct": 0.0463,
+            "take_profit_pct": 0.0608,
+            "cooldown_bars": 82,
+            "relative_performance_period": 350,
+            "relative_performance_threshold": -0.0061,
+            "rvol_period": 77,
+            "rvol_threshold": 3.5608
+          },
+          "metrics": {
+            "total_return": 589.05,
+            "return_pct": 0.59,
+            "max_drawdown": -0.65,
+            "sharpe_ratio": 0.05,
+            "total_trades": 58,
+            "buy_trades": 29,
+            "sell_trades": 29,
+            "final_value": 100589.05,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 499576,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -79.79000000000008,
+            -29,
+            -58
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 67,
+          "params": {
+            "rsi_period": 28,
+            "buy_rsi": 12.4944,
+            "sell_rsi": 64.7278,
+            "ker_period": 12,
+            "ker_reversal_threshold": 10.9344,
+            "ker_entry_threshold": 65.4298,
+            "max_cash_fraction": 0.0651,
+            "stop_loss_pct": 0.0441,
+            "take_profit_pct": 0.0811,
+            "cooldown_bars": 92,
+            "relative_performance_period": 341,
+            "relative_performance_threshold": -0.036,
+            "rvol_period": 76,
+            "rvol_threshold": 3.4422
+          },
+          "metrics": {
+            "total_return": 281.85,
+            "return_pct": 0.28,
+            "max_drawdown": -1.12,
+            "sharpe_ratio": 0.01,
+            "total_trades": 182,
+            "buy_trades": 91,
+            "sell_trades": 91,
+            "final_value": 100281.85,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 526976,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -400.5799999999999,
+            -91,
+            -182
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 353,
+          "params": {
+            "rsi_period": 29,
+            "buy_rsi": 11.7341,
+            "sell_rsi": 51.4426,
+            "ker_period": 9,
+            "ker_reversal_threshold": 20.183,
+            "ker_entry_threshold": 63.191,
+            "max_cash_fraction": 0.0144,
+            "stop_loss_pct": 0.064,
+            "take_profit_pct": 0.0432,
+            "cooldown_bars": 79,
+            "relative_performance_period": 325,
+            "relative_performance_threshold": -0.0133,
+            "rvol_period": 83,
+            "rvol_threshold": 3.4608
+          },
+          "metrics": {
+            "total_return": 28.48,
+            "return_pct": 0.03,
+            "max_drawdown": -0.12,
+            "sharpe_ratio": 0.02,
+            "total_trades": 104,
+            "buy_trades": 52,
+            "sell_trades": 52,
+            "final_value": 100028.48,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 463429,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -614.9499999999999,
+            -52,
+            -104
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 115,
+          "params": {
+            "rsi_period": 21,
+            "buy_rsi": 12.9264,
+            "sell_rsi": 51.6476,
+            "ker_period": 10,
+            "ker_reversal_threshold": 10.5607,
+            "ker_entry_threshold": 66.9683,
+            "max_cash_fraction": 0.0607,
+            "stop_loss_pct": 0.0599,
+            "take_profit_pct": 0.0551,
+            "cooldown_bars": 67,
+            "relative_performance_period": 316,
+            "relative_performance_threshold": -0.0024,
+            "rvol_period": 89,
+            "rvol_threshold": 3.4308
+          },
+          "metrics": {
+            "total_return": -1569.52,
+            "return_pct": -1.57,
+            "max_drawdown": -1.7,
+            "sharpe_ratio": -0.11,
+            "total_trades": 860,
+            "buy_trades": 431,
+            "sell_trades": 429,
+            "final_value": 98430.48,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 444467,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -734.87,
+            -431,
+            -860
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 462,
+          "params": {
+            "rsi_period": 26,
+            "buy_rsi": 12.668,
+            "sell_rsi": 52.5238,
+            "ker_period": 6,
+            "ker_reversal_threshold": 15.8803,
+            "ker_entry_threshold": 62.9496,
+            "max_cash_fraction": 0.0392,
+            "stop_loss_pct": 0.05,
+            "take_profit_pct": 0.0507,
+            "cooldown_bars": 77,
+            "relative_performance_period": 342,
+            "relative_performance_threshold": -0.0199,
+            "rvol_period": 93,
+            "rvol_threshold": 3.6979
+          },
+          "metrics": {
+            "total_return": -717.76,
+            "return_pct": -0.72,
+            "max_drawdown": -0.91,
+            "sharpe_ratio": -0.08,
+            "total_trades": 270,
+            "buy_trades": 135,
+            "sell_trades": 135,
+            "final_value": 99282.24,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 529491,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -829.26,
+            -135,
+            -270
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 198,
+          "params": {
+            "rsi_period": 29,
+            "buy_rsi": 11.4869,
+            "sell_rsi": 52.0362,
+            "ker_period": 14,
+            "ker_reversal_threshold": 20.3975,
+            "ker_entry_threshold": 62.046,
+            "max_cash_fraction": 0.0255,
+            "stop_loss_pct": 0.0679,
+            "take_profit_pct": 0.1114,
+            "cooldown_bars": 83,
+            "relative_performance_period": 333,
+            "relative_performance_threshold": -0.0136,
+            "rvol_period": 77,
+            "rvol_threshold": 3.489
+          },
+          "metrics": {
+            "total_return": 295.75,
+            "return_pct": 0.3,
+            "max_drawdown": -0.12,
+            "sharpe_ratio": 0.1,
+            "total_trades": 116,
+            "buy_trades": 58,
+            "sell_trades": 58,
+            "final_value": 100295.75,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 514931,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -843.3599999999999,
+            -58,
+            -116
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 202,
+          "params": {
+            "rsi_period": 30,
+            "buy_rsi": 12.6761,
+            "sell_rsi": 51.0927,
+            "ker_period": 11,
+            "ker_reversal_threshold": 17.284,
+            "ker_entry_threshold": 60.8297,
+            "max_cash_fraction": 0.0228,
+            "stop_loss_pct": 0.066,
+            "take_profit_pct": 0.0857,
+            "cooldown_bars": 71,
+            "relative_performance_period": 324,
+            "relative_performance_threshold": -0.0063,
+            "rvol_period": 75,
+            "rvol_threshold": 3.4052
+          },
+          "metrics": {
+            "total_return": -212.64,
+            "return_pct": -0.21,
+            "max_drawdown": -0.23,
+            "sharpe_ratio": -0.1,
+            "total_trades": 174,
+            "buy_trades": 87,
+            "sell_trades": 87,
+            "final_value": 99787.36,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 463591,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -956.36,
+            -87,
+            -174
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 329,
+          "params": {
+            "rsi_period": 30,
+            "buy_rsi": 10.7967,
+            "sell_rsi": 51.0254,
+            "ker_period": 13,
+            "ker_reversal_threshold": 16.2446,
+            "ker_entry_threshold": 62.4785,
+            "max_cash_fraction": 0.1235,
+            "stop_loss_pct": 0.0692,
+            "take_profit_pct": 0.1309,
+            "cooldown_bars": 90,
+            "relative_performance_period": 315,
+            "relative_performance_threshold": -0.0002,
+            "rvol_period": 74,
+            "rvol_threshold": 3.5795
+          },
+          "metrics": {
+            "total_return": 1024.57,
+            "return_pct": 1.02,
+            "max_drawdown": -1.13,
+            "sharpe_ratio": 0.04,
+            "total_trades": 76,
+            "buy_trades": 38,
+            "sell_trades": 38,
+            "final_value": 101024.57,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 489155,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -1093.91,
+            -38,
+            -76
+          ],
+          "activity_penalty": 0.0
+        }
+      ],
+      "top_params": [
+        {
+          "trial": 9,
+          "params": {
+            "rsi_period": 32,
+            "buy_rsi": 11.1065,
+            "sell_rsi": 73.0849,
+            "ker_period": 8,
+            "ker_reversal_threshold": 14.3086,
+            "ker_entry_threshold": 24.5582,
+            "max_cash_fraction": 0.2328,
+            "stop_loss_pct": 0.0741,
+            "take_profit_pct": 0.4404,
+            "cooldown_bars": 35,
+            "relative_performance_period": 225,
+            "relative_performance_threshold": -0.0622,
+            "rvol_period": 20,
+            "rvol_threshold": 2.8812
+          },
+          "metrics": {
+            "total_return": 1189.55,
+            "return_pct": 1.19,
+            "max_drawdown": -3.8,
+            "sharpe_ratio": 0.02,
+            "total_trades": 74,
+            "buy_trades": 37,
+            "sell_trades": 37,
+            "final_value": 101189.55,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 367436,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            707.73,
+            -37,
+            -74
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 11,
+          "params": {
+            "rsi_period": 20,
+            "buy_rsi": 12.5311,
+            "sell_rsi": 72.547,
+            "ker_period": 18,
+            "ker_reversal_threshold": 5.1921,
+            "ker_entry_threshold": 43.6697,
+            "max_cash_fraction": 0.0612,
+            "stop_loss_pct": 0.0372,
+            "take_profit_pct": 0.1905,
+            "cooldown_bars": 76,
+            "relative_performance_period": 325,
+            "relative_performance_threshold": -0.028,
+            "rvol_period": 30,
+            "rvol_threshold": 3.5536
+          },
+          "metrics": {
+            "total_return": 4214.97,
+            "return_pct": 4.21,
+            "max_drawdown": -2.96,
+            "sharpe_ratio": 0.07,
+            "total_trades": 787,
+            "buy_trades": 411,
+            "sell_trades": 376,
+            "final_value": 104214.97,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 485199,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            570.2500000000005,
+            -411,
+            -787
+          ],
+          "activity_penalty": 0.0
+        }
+      ]
+    },
+    "RockhopperPenguin": {
+      "initial_params": {
+        "bb_period": 91,
+        "bb_stddev": 0.8897,
+        "upper_band_buffer": 0.6769,
+        "max_cash_fraction": 0.13,
+        "stop_loss_pct": 0.0365,
+        "take_profit_pct": 0.0557,
+        "cooldown_bars": 94,
+        "relative_performance_period": 289,
+        "relative_performance_threshold": -0.087,
+        "rvol_period": 64,
+        "rvol_threshold": 1.1271,
+        "trend_reversal_threshold": 0.0937,
+        "trend_entry_threshold": 0.3327
+      },
+      "best_params": {
+        "bb_period": 92,
+        "bb_stddev": 3.1727,
+        "upper_band_buffer": 0.8103,
+        "max_cash_fraction": 0.1705,
+        "stop_loss_pct": 0.1088,
+        "take_profit_pct": 0.403,
+        "cooldown_bars": 78,
+        "relative_performance_period": 212,
+        "relative_performance_threshold": -0.0879,
+        "rvol_period": 11,
+        "rvol_threshold": 4.9597,
+        "trend_reversal_threshold": 0.9889,
+        "trend_entry_threshold": 0.1201
+      },
+      "best_metrics": {
+        "total_return": 22280.13,
+        "return_pct": 22.28,
+        "max_drawdown": -7.53,
+        "sharpe_ratio": 0.14,
+        "total_trades": 513,
+        "buy_trades": 271,
+        "sell_trades": 242,
+        "final_value": 122280.13,
+        "stale_position_count": 0,
+        "coverage_blocked_decisions": 338906,
+        "coverage_blocked_orders": 0
+      },
+      "best_score": [
+        18278.75,
+        -271,
+        -513
+      ],
+      "validation_params": [
+        {
+          "trial": 373,
+          "params": {
+            "bb_period": 92,
+            "bb_stddev": 3.1727,
+            "upper_band_buffer": 0.8103,
+            "max_cash_fraction": 0.1705,
+            "stop_loss_pct": 0.1088,
+            "take_profit_pct": 0.403,
+            "cooldown_bars": 78,
+            "relative_performance_period": 212,
+            "relative_performance_threshold": -0.0879,
+            "rvol_period": 11,
+            "rvol_threshold": 4.9597,
+            "trend_reversal_threshold": 0.9889,
+            "trend_entry_threshold": 0.1201
+          },
+          "metrics": {
+            "total_return": 22280.13,
+            "return_pct": 22.28,
+            "max_drawdown": -7.53,
+            "sharpe_ratio": 0.14,
+            "total_trades": 513,
+            "buy_trades": 271,
+            "sell_trades": 242,
+            "final_value": 122280.13,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 338906,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            18278.75,
+            -271,
+            -513
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 410,
+          "params": {
+            "bb_period": 90,
+            "bb_stddev": 3.2609,
+            "upper_band_buffer": 0.9174,
+            "max_cash_fraction": 0.1782,
+            "stop_loss_pct": 0.1137,
+            "take_profit_pct": 0.4063,
+            "cooldown_bars": 82,
+            "relative_performance_period": 217,
+            "relative_performance_threshold": -0.0962,
+            "rvol_period": 17,
+            "rvol_threshold": 4.7008,
+            "trend_reversal_threshold": 0.9845,
+            "trend_entry_threshold": 0.1678
+          },
+          "metrics": {
+            "total_return": 18172.43,
+            "return_pct": 18.17,
+            "max_drawdown": -5.69,
+            "sharpe_ratio": 0.13,
+            "total_trades": 435,
+            "buy_trades": 223,
+            "sell_trades": 212,
+            "final_value": 118172.43,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 367068,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            13272.66,
+            -223,
+            -435
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 402,
+          "params": {
+            "bb_period": 94,
+            "bb_stddev": 3.0461,
+            "upper_band_buffer": 0.8387,
+            "max_cash_fraction": 0.1753,
+            "stop_loss_pct": 0.1143,
+            "take_profit_pct": 0.3961,
+            "cooldown_bars": 76,
+            "relative_performance_period": 237,
+            "relative_performance_threshold": -0.0913,
+            "rvol_period": 17,
+            "rvol_threshold": 4.5383,
+            "trend_reversal_threshold": 0.9883,
+            "trend_entry_threshold": 0.1146
+          },
+          "metrics": {
+            "total_return": 16691.44,
+            "return_pct": 16.69,
+            "max_drawdown": -8.8,
+            "sharpe_ratio": 0.09,
+            "total_trades": 544,
+            "buy_trades": 285,
+            "sell_trades": 259,
+            "final_value": 116691.44,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 392564,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            12875.64,
+            -285,
+            -544
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 191,
+          "params": {
+            "bb_period": 98,
+            "bb_stddev": 2.8546,
+            "upper_band_buffer": 0.7013,
+            "max_cash_fraction": 0.1631,
+            "stop_loss_pct": 0.0967,
+            "take_profit_pct": 0.4344,
+            "cooldown_bars": 78,
+            "relative_performance_period": 246,
+            "relative_performance_threshold": -0.0644,
+            "rvol_period": 19,
+            "rvol_threshold": 4.6016,
+            "trend_reversal_threshold": 0.999,
+            "trend_entry_threshold": 0.2527
+          },
+          "metrics": {
+            "total_return": 15095.13,
+            "return_pct": 15.1,
+            "max_drawdown": -4.26,
+            "sharpe_ratio": 0.12,
+            "total_trades": 818,
+            "buy_trades": 436,
+            "sell_trades": 382,
+            "final_value": 115095.13,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 393453,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            11742.0,
+            -436,
+            -818
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 367,
+          "params": {
+            "bb_period": 93,
+            "bb_stddev": 3.1646,
+            "upper_band_buffer": 0.8275,
+            "max_cash_fraction": 0.1337,
+            "stop_loss_pct": 0.0972,
+            "take_profit_pct": 0.3916,
+            "cooldown_bars": 71,
+            "relative_performance_period": 246,
+            "relative_performance_threshold": -0.0845,
+            "rvol_period": 12,
+            "rvol_threshold": 4.4318,
+            "trend_reversal_threshold": 0.9953,
+            "trend_entry_threshold": 0.1653
+          },
+          "metrics": {
+            "total_return": 16167.84,
+            "return_pct": 16.17,
+            "max_drawdown": -6.12,
+            "sharpe_ratio": 0.11,
+            "total_trades": 489,
+            "buy_trades": 254,
+            "sell_trades": 235,
+            "final_value": 116167.84,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 368978,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            11261.83,
+            -254,
+            -489
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 327,
+          "params": {
+            "bb_period": 92,
+            "bb_stddev": 3.0299,
+            "upper_band_buffer": 0.8536,
+            "max_cash_fraction": 0.1487,
+            "stop_loss_pct": 0.0921,
+            "take_profit_pct": 0.3939,
+            "cooldown_bars": 76,
+            "relative_performance_period": 248,
+            "relative_performance_threshold": -0.0897,
+            "rvol_period": 11,
+            "rvol_threshold": 4.5881,
+            "trend_reversal_threshold": 0.994,
+            "trend_entry_threshold": 0.146
+          },
+          "metrics": {
+            "total_return": 13214.47,
+            "return_pct": 13.21,
+            "max_drawdown": -6.69,
+            "sharpe_ratio": 0.09,
+            "total_trades": 610,
+            "buy_trades": 322,
+            "sell_trades": 288,
+            "final_value": 113214.47,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 426139,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            10287.439999999999,
+            -322,
+            -610
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 416,
+          "params": {
+            "bb_period": 96,
+            "bb_stddev": 3.0826,
+            "upper_band_buffer": 0.7787,
+            "max_cash_fraction": 0.1467,
+            "stop_loss_pct": 0.0992,
+            "take_profit_pct": 0.4106,
+            "cooldown_bars": 66,
+            "relative_performance_period": 243,
+            "relative_performance_threshold": -0.0814,
+            "rvol_period": 10,
+            "rvol_threshold": 4.501,
+            "trend_reversal_threshold": 0.9792,
+            "trend_entry_threshold": 0.1506
+          },
+          "metrics": {
+            "total_return": 13418.8,
+            "return_pct": 13.42,
+            "max_drawdown": -6.5,
+            "sharpe_ratio": 0.08,
+            "total_trades": 538,
+            "buy_trades": 282,
+            "sell_trades": 256,
+            "final_value": 113418.8,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 426436,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            9070.009999999998,
+            -282,
+            -538
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 294,
+          "params": {
+            "bb_period": 100,
+            "bb_stddev": 2.8963,
+            "upper_band_buffer": 0.8487,
+            "max_cash_fraction": 0.1688,
+            "stop_loss_pct": 0.0963,
+            "take_profit_pct": 0.3765,
+            "cooldown_bars": 77,
+            "relative_performance_period": 232,
+            "relative_performance_threshold": -0.0645,
+            "rvol_period": 14,
+            "rvol_threshold": 4.9096,
+            "trend_reversal_threshold": 0.9555,
+            "trend_entry_threshold": 0.2777
+          },
+          "metrics": {
+            "total_return": 11227.27,
+            "return_pct": 11.23,
+            "max_drawdown": -6.76,
+            "sharpe_ratio": 0.1,
+            "total_trades": 680,
+            "buy_trades": 363,
+            "sell_trades": 317,
+            "final_value": 111227.27,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 362542,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            9021.23,
+            -363,
+            -680
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 36,
+          "params": {
+            "bb_period": 100,
+            "bb_stddev": 2.549,
+            "upper_band_buffer": 0.8068,
+            "max_cash_fraction": 0.3554,
+            "stop_loss_pct": 0.0384,
+            "take_profit_pct": 0.4656,
+            "cooldown_bars": 52,
+            "relative_performance_period": 162,
+            "relative_performance_threshold": -0.0963,
+            "rvol_period": 83,
+            "rvol_threshold": 3.2114,
+            "trend_reversal_threshold": 0.9512,
+            "trend_entry_threshold": 0.6485
+          },
+          "metrics": {
+            "total_return": 12171.03,
+            "return_pct": 12.17,
+            "max_drawdown": -3.05,
+            "sharpe_ratio": 0.11,
+            "total_trades": 98,
+            "buy_trades": 49,
+            "sell_trades": 49,
+            "final_value": 112171.03,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 299080,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            8837.95,
+            -49,
+            -98
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 488,
+          "params": {
+            "bb_period": 92,
+            "bb_stddev": 3.048,
+            "upper_band_buffer": 0.8485,
+            "max_cash_fraction": 0.1569,
+            "stop_loss_pct": 0.097,
+            "take_profit_pct": 0.3675,
+            "cooldown_bars": 84,
+            "relative_performance_period": 220,
+            "relative_performance_threshold": -0.0954,
+            "rvol_period": 10,
+            "rvol_threshold": 4.7398,
+            "trend_reversal_threshold": 0.9533,
+            "trend_entry_threshold": 0.1969
+          },
+          "metrics": {
+            "total_return": 14129.86,
+            "return_pct": 14.13,
+            "max_drawdown": -4.25,
+            "sharpe_ratio": 0.11,
+            "total_trades": 562,
+            "buy_trades": 296,
+            "sell_trades": 266,
+            "final_value": 114129.86,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 356861,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            7954.81,
+            -296,
+            -562
+          ],
+          "activity_penalty": 0.0
+        }
+      ],
+      "top_params": [
+        {
+          "trial": 373,
+          "params": {
+            "bb_period": 92,
+            "bb_stddev": 3.1727,
+            "upper_band_buffer": 0.8103,
+            "max_cash_fraction": 0.1705,
+            "stop_loss_pct": 0.1088,
+            "take_profit_pct": 0.403,
+            "cooldown_bars": 78,
+            "relative_performance_period": 212,
+            "relative_performance_threshold": -0.0879,
+            "rvol_period": 11,
+            "rvol_threshold": 4.9597,
+            "trend_reversal_threshold": 0.9889,
+            "trend_entry_threshold": 0.1201
+          },
+          "metrics": {
+            "total_return": 22280.13,
+            "return_pct": 22.28,
+            "max_drawdown": -7.53,
+            "sharpe_ratio": 0.14,
+            "total_trades": 513,
+            "buy_trades": 271,
+            "sell_trades": 242,
+            "final_value": 122280.13,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 338906,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            18278.75,
+            -271,
+            -513
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 410,
+          "params": {
+            "bb_period": 90,
+            "bb_stddev": 3.2609,
+            "upper_band_buffer": 0.9174,
+            "max_cash_fraction": 0.1782,
+            "stop_loss_pct": 0.1137,
+            "take_profit_pct": 0.4063,
+            "cooldown_bars": 82,
+            "relative_performance_period": 217,
+            "relative_performance_threshold": -0.0962,
+            "rvol_period": 17,
+            "rvol_threshold": 4.7008,
+            "trend_reversal_threshold": 0.9845,
+            "trend_entry_threshold": 0.1678
+          },
+          "metrics": {
+            "total_return": 18172.43,
+            "return_pct": 18.17,
+            "max_drawdown": -5.69,
+            "sharpe_ratio": 0.13,
+            "total_trades": 435,
+            "buy_trades": 223,
+            "sell_trades": 212,
+            "final_value": 118172.43,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 367068,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            13272.66,
+            -223,
+            -435
+          ],
+          "activity_penalty": 0.0
+        }
+      ]
+    },
+    "EmperorPenguin": {
+      "initial_params": {
+        "rsi_period": 45,
+        "buy_rsi": 10.0099,
+        "sell_rsi": 87.0775,
+        "bb_period": 41,
+        "bb_stddev": 1.2812,
+        "upper_band_buffer": 0.6706,
+        "ker_period": 48,
+        "ker_reversal_threshold": 40.7367,
+        "ker_entry_threshold": 40.907,
+        "trend_reversal_threshold": 0.5905,
+        "trend_entry_threshold": 0.1318,
+        "max_cash_fraction": 0.0559,
+        "stop_loss_pct": 0.0542,
+        "take_profit_pct": 0.303,
+        "cooldown_bars": 71,
+        "relative_performance_period": 111,
+        "relative_performance_threshold": 0.0074,
+        "rvol_period": 99,
+        "rvol_threshold": 3.1798
+      },
+      "best_params": {
+        "rsi_period": 43,
+        "buy_rsi": 26.7874,
+        "sell_rsi": 95.1064,
+        "bb_period": 14,
+        "bb_stddev": 2.8094,
+        "upper_band_buffer": 0.3616,
+        "ker_period": 25,
+        "ker_reversal_threshold": 9.7723,
+        "ker_entry_threshold": 67.5284,
+        "trend_reversal_threshold": 0.1579,
+        "trend_entry_threshold": 1.0089,
+        "max_cash_fraction": 0.1292,
+        "stop_loss_pct": 0.1119,
+        "take_profit_pct": 0.4658,
+        "cooldown_bars": 49,
+        "relative_performance_period": 241,
+        "relative_performance_threshold": -0.0933,
+        "rvol_period": 33,
+        "rvol_threshold": 1.4883
+      },
+      "best_metrics": {
+        "total_return": 5458.46,
+        "return_pct": 5.46,
+        "max_drawdown": -1.16,
+        "sharpe_ratio": 0.13,
+        "total_trades": 555,
+        "buy_trades": 278,
+        "sell_trades": 277,
+        "final_value": 105458.46,
+        "stale_position_count": 0,
+        "coverage_blocked_decisions": 378418,
+        "coverage_blocked_orders": 0
+      },
+      "best_score": [
+        2551.35,
+        -278,
+        -555
+      ],
+      "validation_params": [
+        {
+          "trial": 247,
+          "params": {
+            "rsi_period": 43,
+            "buy_rsi": 26.7874,
+            "sell_rsi": 95.1064,
+            "bb_period": 14,
+            "bb_stddev": 2.8094,
+            "upper_band_buffer": 0.3616,
+            "ker_period": 25,
+            "ker_reversal_threshold": 9.7723,
+            "ker_entry_threshold": 67.5284,
+            "trend_reversal_threshold": 0.1579,
+            "trend_entry_threshold": 1.0089,
+            "max_cash_fraction": 0.1292,
+            "stop_loss_pct": 0.1119,
+            "take_profit_pct": 0.4658,
+            "cooldown_bars": 49,
+            "relative_performance_period": 241,
+            "relative_performance_threshold": -0.0933,
+            "rvol_period": 33,
+            "rvol_threshold": 1.4883
+          },
+          "metrics": {
+            "total_return": 5458.46,
+            "return_pct": 5.46,
+            "max_drawdown": -1.16,
+            "sharpe_ratio": 0.13,
+            "total_trades": 555,
+            "buy_trades": 278,
+            "sell_trades": 277,
+            "final_value": 105458.46,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 378418,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            2551.35,
+            -278,
+            -555
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 449,
+          "params": {
+            "rsi_period": 40,
+            "buy_rsi": 22.8474,
+            "sell_rsi": 99.8922,
+            "bb_period": 15,
+            "bb_stddev": 2.6967,
+            "upper_band_buffer": 0.4141,
+            "ker_period": 23,
+            "ker_reversal_threshold": 10.3435,
+            "ker_entry_threshold": 67.4369,
+            "trend_reversal_threshold": 0.2344,
+            "trend_entry_threshold": 1.0217,
+            "max_cash_fraction": 0.1188,
+            "stop_loss_pct": 0.1161,
+            "take_profit_pct": 0.4516,
+            "cooldown_bars": 42,
+            "relative_performance_period": 248,
+            "relative_performance_threshold": -0.0969,
+            "rvol_period": 28,
+            "rvol_threshold": 1.4679
+          },
+          "metrics": {
+            "total_return": 5419.75,
+            "return_pct": 5.42,
+            "max_drawdown": -1.0,
+            "sharpe_ratio": 0.16,
+            "total_trades": 414,
+            "buy_trades": 207,
+            "sell_trades": 207,
+            "final_value": 105419.75,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 390686,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            939.4399999999996,
+            -207,
+            -414
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 342,
+          "params": {
+            "rsi_period": 39,
+            "buy_rsi": 21.801,
+            "sell_rsi": 93.782,
+            "bb_period": 11,
+            "bb_stddev": 2.512,
+            "upper_band_buffer": 0.3985,
+            "ker_period": 27,
+            "ker_reversal_threshold": 11.9065,
+            "ker_entry_threshold": 70.9777,
+            "trend_reversal_threshold": 0.2023,
+            "trend_entry_threshold": 1.0364,
+            "max_cash_fraction": 0.1332,
+            "stop_loss_pct": 0.1096,
+            "take_profit_pct": 0.4394,
+            "cooldown_bars": 52,
+            "relative_performance_period": 301,
+            "relative_performance_threshold": -0.0958,
+            "rvol_period": 28,
+            "rvol_threshold": 1.2084
+          },
+          "metrics": {
+            "total_return": 1341.49,
+            "return_pct": 1.34,
+            "max_drawdown": -2.57,
+            "sharpe_ratio": 0.03,
+            "total_trades": 275,
+            "buy_trades": 138,
+            "sell_trades": 137,
+            "final_value": 101341.49,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 447575,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            672.65,
+            -138,
+            -275
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 382,
+          "params": {
+            "rsi_period": 46,
+            "buy_rsi": 22.9739,
+            "sell_rsi": 81.7026,
+            "bb_period": 13,
+            "bb_stddev": 2.7952,
+            "upper_band_buffer": 0.246,
+            "ker_period": 24,
+            "ker_reversal_threshold": 1.8896,
+            "ker_entry_threshold": 69.3252,
+            "trend_reversal_threshold": 0.399,
+            "trend_entry_threshold": 1.0116,
+            "max_cash_fraction": 0.1308,
+            "stop_loss_pct": 0.1077,
+            "take_profit_pct": 0.456,
+            "cooldown_bars": 52,
+            "relative_performance_period": 262,
+            "relative_performance_threshold": -0.091,
+            "rvol_period": 19,
+            "rvol_threshold": 1.3293
+          },
+          "metrics": {
+            "total_return": 3643.88,
+            "return_pct": 3.64,
+            "max_drawdown": -2.84,
+            "sharpe_ratio": 0.08,
+            "total_trades": 232,
+            "buy_trades": 116,
+            "sell_trades": 116,
+            "final_value": 103643.88,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 426234,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            552.52,
+            -116,
+            -232
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 446,
+          "params": {
+            "rsi_period": 40,
+            "buy_rsi": 24.5716,
+            "sell_rsi": 93.773,
+            "bb_period": 10,
+            "bb_stddev": 2.65,
+            "upper_band_buffer": 0.411,
+            "ker_period": 26,
+            "ker_reversal_threshold": 7.9441,
+            "ker_entry_threshold": 74.7925,
+            "trend_reversal_threshold": 0.2608,
+            "trend_entry_threshold": 1.0606,
+            "max_cash_fraction": 0.1416,
+            "stop_loss_pct": 0.1076,
+            "take_profit_pct": 0.4073,
+            "cooldown_bars": 57,
+            "relative_performance_period": 282,
+            "relative_performance_threshold": -0.0956,
+            "rvol_period": 30,
+            "rvol_threshold": 1.019
+          },
+          "metrics": {
+            "total_return": 2474.02,
+            "return_pct": 2.47,
+            "max_drawdown": -3.28,
+            "sharpe_ratio": 0.06,
+            "total_trades": 166,
+            "buy_trades": 83,
+            "sell_trades": 83,
+            "final_value": 102474.02,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 415101,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            125.7199999999998,
+            -83,
+            -166
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 316,
+          "params": {
+            "rsi_period": 45,
+            "buy_rsi": 23.7068,
+            "sell_rsi": 78.2644,
+            "bb_period": 11,
+            "bb_stddev": 2.4665,
+            "upper_band_buffer": 0.3841,
+            "ker_period": 24,
+            "ker_reversal_threshold": 6.7582,
+            "ker_entry_threshold": 63.8972,
+            "trend_reversal_threshold": 0.561,
+            "trend_entry_threshold": 1.0074,
+            "max_cash_fraction": 0.1873,
+            "stop_loss_pct": 0.1144,
+            "take_profit_pct": 0.457,
+            "cooldown_bars": 45,
+            "relative_performance_period": 298,
+            "relative_performance_threshold": -0.097,
+            "rvol_period": 20,
+            "rvol_threshold": 1.1962
+          },
+          "metrics": {
+            "total_return": 2497.54,
+            "return_pct": 2.5,
+            "max_drawdown": -5.33,
+            "sharpe_ratio": 0.04,
+            "total_trades": 481,
+            "buy_trades": 241,
+            "sell_trades": 240,
+            "final_value": 102497.54,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 457069,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            105.34000000000015,
+            -241,
+            -481
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 197,
+          "params": {
+            "rsi_period": 40,
+            "buy_rsi": 21.477,
+            "sell_rsi": 92.1695,
+            "bb_period": 14,
+            "bb_stddev": 2.7717,
+            "upper_band_buffer": 0.3529,
+            "ker_period": 22,
+            "ker_reversal_threshold": 9.8323,
+            "ker_entry_threshold": 70.9087,
+            "trend_reversal_threshold": 0.357,
+            "trend_entry_threshold": 0.9809,
+            "max_cash_fraction": 0.1525,
+            "stop_loss_pct": 0.1124,
+            "take_profit_pct": 0.4477,
+            "cooldown_bars": 47,
+            "relative_performance_period": 291,
+            "relative_performance_threshold": -0.097,
+            "rvol_period": 25,
+            "rvol_threshold": 1.1183
+          },
+          "metrics": {
+            "total_return": 1210.39,
+            "return_pct": 1.21,
+            "max_drawdown": -2.04,
+            "sharpe_ratio": 0.03,
+            "total_trades": 300,
+            "buy_trades": 151,
+            "sell_trades": 149,
+            "final_value": 101210.39,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 464309,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            71.2800000000002,
+            -151,
+            -300
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 461,
+          "params": {
+            "rsi_period": 48,
+            "buy_rsi": 24.9772,
+            "sell_rsi": 76.7926,
+            "bb_period": 12,
+            "bb_stddev": 2.3515,
+            "upper_band_buffer": 0.2899,
+            "ker_period": 23,
+            "ker_reversal_threshold": 6.2006,
+            "ker_entry_threshold": 74.3995,
+            "trend_reversal_threshold": 0.4704,
+            "trend_entry_threshold": 1.0684,
+            "max_cash_fraction": 0.1311,
+            "stop_loss_pct": 0.0935,
+            "take_profit_pct": 0.4862,
+            "cooldown_bars": 60,
+            "relative_performance_period": 279,
+            "relative_performance_threshold": -0.0887,
+            "rvol_period": 17,
+            "rvol_threshold": 1.1823
+          },
+          "metrics": {
+            "total_return": 164.39,
+            "return_pct": 0.16,
+            "max_drawdown": -1.52,
+            "sharpe_ratio": 0.01,
+            "total_trades": 202,
+            "buy_trades": 101,
+            "sell_trades": 101,
+            "final_value": 100164.39,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 445350,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            52.889999999999986,
+            -101,
+            -202
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 389,
+          "params": {
+            "rsi_period": 46,
+            "buy_rsi": 23.4454,
+            "sell_rsi": 83.5681,
+            "bb_period": 13,
+            "bb_stddev": 2.7639,
+            "upper_band_buffer": 0.2448,
+            "ker_period": 24,
+            "ker_reversal_threshold": 1.6732,
+            "ker_entry_threshold": 69.0164,
+            "trend_reversal_threshold": 0.3555,
+            "trend_entry_threshold": 1.0115,
+            "max_cash_fraction": 0.1628,
+            "stop_loss_pct": 0.1043,
+            "take_profit_pct": 0.4459,
+            "cooldown_bars": 48,
+            "relative_performance_period": 268,
+            "relative_performance_threshold": -0.0907,
+            "rvol_period": 22,
+            "rvol_threshold": 1.3134
+          },
+          "metrics": {
+            "total_return": 1108.25,
+            "return_pct": 1.11,
+            "max_drawdown": -2.33,
+            "sharpe_ratio": 0.04,
+            "total_trades": 225,
+            "buy_trades": 113,
+            "sell_trades": 112,
+            "final_value": 101108.25,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 415588,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            10.299999999999955,
+            -113,
+            -225
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 212,
+          "params": {
+            "rsi_period": 38,
+            "buy_rsi": 20.7951,
+            "sell_rsi": 96.2382,
+            "bb_period": 19,
+            "bb_stddev": 2.7515,
+            "upper_band_buffer": 0.3837,
+            "ker_period": 21,
+            "ker_reversal_threshold": 8.0414,
+            "ker_entry_threshold": 68.8905,
+            "trend_reversal_threshold": 0.3514,
+            "trend_entry_threshold": 1.027,
+            "max_cash_fraction": 0.1395,
+            "stop_loss_pct": 0.1035,
+            "take_profit_pct": 0.4363,
+            "cooldown_bars": 43,
+            "relative_performance_period": 295,
+            "relative_performance_threshold": -0.096,
+            "rvol_period": 26,
+            "rvol_threshold": 1.2776
+          },
+          "metrics": {
+            "total_return": 5115.94,
+            "return_pct": 5.12,
+            "max_drawdown": -1.47,
+            "sharpe_ratio": 0.15,
+            "total_trades": 320,
+            "buy_trades": 160,
+            "sell_trades": 160,
+            "final_value": 105115.94,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 448656,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            -13.94000000000051,
+            -160,
+            -320
+          ],
+          "activity_penalty": 0.0
+        }
+      ],
+      "top_params": [
+        {
+          "trial": 247,
+          "params": {
+            "rsi_period": 43,
+            "buy_rsi": 26.7874,
+            "sell_rsi": 95.1064,
+            "bb_period": 14,
+            "bb_stddev": 2.8094,
+            "upper_band_buffer": 0.3616,
+            "ker_period": 25,
+            "ker_reversal_threshold": 9.7723,
+            "ker_entry_threshold": 67.5284,
+            "trend_reversal_threshold": 0.1579,
+            "trend_entry_threshold": 1.0089,
+            "max_cash_fraction": 0.1292,
+            "stop_loss_pct": 0.1119,
+            "take_profit_pct": 0.4658,
+            "cooldown_bars": 49,
+            "relative_performance_period": 241,
+            "relative_performance_threshold": -0.0933,
+            "rvol_period": 33,
+            "rvol_threshold": 1.4883
+          },
+          "metrics": {
+            "total_return": 5458.46,
+            "return_pct": 5.46,
+            "max_drawdown": -1.16,
+            "sharpe_ratio": 0.13,
+            "total_trades": 555,
+            "buy_trades": 278,
+            "sell_trades": 277,
+            "final_value": 105458.46,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 378418,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            2551.35,
+            -278,
+            -555
+          ],
+          "activity_penalty": 0.0
+        },
+        {
+          "trial": 449,
+          "params": {
+            "rsi_period": 40,
+            "buy_rsi": 22.8474,
+            "sell_rsi": 99.8922,
+            "bb_period": 15,
+            "bb_stddev": 2.6967,
+            "upper_band_buffer": 0.4141,
+            "ker_period": 23,
+            "ker_reversal_threshold": 10.3435,
+            "ker_entry_threshold": 67.4369,
+            "trend_reversal_threshold": 0.2344,
+            "trend_entry_threshold": 1.0217,
+            "max_cash_fraction": 0.1188,
+            "stop_loss_pct": 0.1161,
+            "take_profit_pct": 0.4516,
+            "cooldown_bars": 42,
+            "relative_performance_period": 248,
+            "relative_performance_threshold": -0.0969,
+            "rvol_period": 28,
+            "rvol_threshold": 1.4679
+          },
+          "metrics": {
+            "total_return": 5419.75,
+            "return_pct": 5.42,
+            "max_drawdown": -1.0,
+            "sharpe_ratio": 0.16,
+            "total_trades": 414,
+            "buy_trades": 207,
+            "sell_trades": 207,
+            "final_value": 105419.75,
+            "stale_position_count": 0,
+            "coverage_blocked_decisions": 390686,
+            "coverage_blocked_orders": 0
+          },
+          "score": [
+            939.4399999999996,
+            -207,
+            -414
+          ],
+          "activity_penalty": 0.0
+        }
+      ]
+    }
+  }
+}

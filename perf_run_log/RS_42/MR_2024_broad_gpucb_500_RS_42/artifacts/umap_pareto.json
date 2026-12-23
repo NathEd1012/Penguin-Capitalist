@@ -1,0 +1,326 @@
+{
+  "source": "/gpfs/bwfor/home/hd/hd_hd/hd_qp268/Penguin-Capitalist/run_log/MasterPeng_ALL_RUNS_TC1.0_TS500/Year2024/RS_42/MR_2024_broad_gpucb_500_RS_42/artifacts/json/trainable_penguin_parameter_log.json",
+  "umap_version": "0.5.12",
+  "seed": 42,
+  "n_neighbors": 15,
+  "min_dist": 0.1,
+  "metric": "euclidean",
+  "color_by": "objective",
+  "minimum_buys": 20,
+  "scaling": "min-max of observed eligible parameter values; constant parameters removed",
+  "performance_used_as_embedding_feature": false,
+  "strategies": {
+    "EmperorPenguin": {
+      "parameters": [
+        "bb_period",
+        "bb_stddev",
+        "buy_rsi",
+        "cooldown_bars",
+        "ker_entry_threshold",
+        "ker_period",
+        "ker_reversal_threshold",
+        "max_cash_fraction",
+        "relative_performance_period",
+        "relative_performance_threshold",
+        "rsi_period",
+        "rvol_period",
+        "rvol_threshold",
+        "sell_rsi",
+        "stop_loss_pct",
+        "take_profit_pct",
+        "trend_entry_threshold",
+        "trend_reversal_threshold",
+        "upper_band_buffer"
+      ],
+      "varying_parameters": [
+        "bb_period",
+        "bb_stddev",
+        "buy_rsi",
+        "cooldown_bars",
+        "ker_entry_threshold",
+        "ker_period",
+        "ker_reversal_threshold",
+        "max_cash_fraction",
+        "relative_performance_period",
+        "relative_performance_threshold",
+        "rsi_period",
+        "rvol_period",
+        "rvol_threshold",
+        "sell_rsi",
+        "stop_loss_pct",
+        "take_profit_pct",
+        "trend_entry_threshold",
+        "trend_reversal_threshold",
+        "upper_band_buffer"
+      ],
+      "bounds": {
+        "bb_period": [
+          10.0,
+          100.0
+        ],
+        "bb_stddev": [
+          0.5,
+          4.0
+        ],
+        "buy_rsi": [
+          5.0,
+          50.0
+        ],
+        "cooldown_bars": [
+          0.0,
+          100.0
+        ],
+        "ker_entry_threshold": [
+          0.01,
+          75.0
+        ],
+        "ker_period": [
+          5.0,
+          50.0
+        ],
+        "ker_reversal_threshold": [
+          0.0,
+          55.0
+        ],
+        "max_cash_fraction": [
+          0.01,
+          0.5
+        ],
+        "relative_performance_period": [
+          10.0,
+          360.0
+        ],
+        "relative_performance_threshold": [
+          -0.1,
+          0.05
+        ],
+        "rsi_period": [
+          5.0,
+          50.0
+        ],
+        "rvol_period": [
+          10.0,
+          120.0
+        ],
+        "rvol_threshold": [
+          1.0,
+          5.0
+        ],
+        "sell_rsi": [
+          50.0,
+          100.0
+        ],
+        "stop_loss_pct": [
+          0.01,
+          0.2
+        ],
+        "take_profit_pct": [
+          0.005,
+          0.5
+        ],
+        "trend_entry_threshold": [
+          0.1,
+          1.1
+        ],
+        "trend_reversal_threshold": [
+          0.0,
+          1.0
+        ],
+        "upper_band_buffer": [
+          -0.25,
+          1.0
+        ]
+      },
+      "completed_trials": 500,
+      "plotted_trials": 471,
+      "n_neighbors": 15,
+      "embedded": true
+    },
+    "GentooPenguin": {
+      "parameters": [
+        "buy_rsi",
+        "cooldown_bars",
+        "ker_entry_threshold",
+        "ker_period",
+        "ker_reversal_threshold",
+        "max_cash_fraction",
+        "relative_performance_period",
+        "relative_performance_threshold",
+        "rsi_period",
+        "rvol_period",
+        "rvol_threshold",
+        "sell_rsi",
+        "stop_loss_pct",
+        "take_profit_pct"
+      ],
+      "varying_parameters": [
+        "buy_rsi",
+        "cooldown_bars",
+        "ker_entry_threshold",
+        "ker_period",
+        "ker_reversal_threshold",
+        "max_cash_fraction",
+        "relative_performance_period",
+        "relative_performance_threshold",
+        "rsi_period",
+        "rvol_period",
+        "rvol_threshold",
+        "sell_rsi",
+        "stop_loss_pct",
+        "take_profit_pct"
+      ],
+      "bounds": {
+        "buy_rsi": [
+          5.0,
+          50.0
+        ],
+        "cooldown_bars": [
+          0.0,
+          100.0
+        ],
+        "ker_entry_threshold": [
+          0.01,
+          75.0
+        ],
+        "ker_period": [
+          5.0,
+          50.0
+        ],
+        "ker_reversal_threshold": [
+          0.0,
+          55.0
+        ],
+        "max_cash_fraction": [
+          0.01,
+          0.5
+        ],
+        "relative_performance_period": [
+          10.0,
+          360.0
+        ],
+        "relative_performance_threshold": [
+          -0.1,
+          0.05
+        ],
+        "rsi_period": [
+          5.0,
+          50.0
+        ],
+        "rvol_period": [
+          10.0,
+          120.0
+        ],
+        "rvol_threshold": [
+          1.0,
+          5.0
+        ],
+        "sell_rsi": [
+          50.0,
+          100.0
+        ],
+        "stop_loss_pct": [
+          0.01,
+          0.2
+        ],
+        "take_profit_pct": [
+          0.005,
+          0.5
+        ]
+      },
+      "completed_trials": 500,
+      "plotted_trials": 462,
+      "n_neighbors": 15,
+      "embedded": true
+    },
+    "RockhopperPenguin": {
+      "parameters": [
+        "bb_period",
+        "bb_stddev",
+        "cooldown_bars",
+        "max_cash_fraction",
+        "relative_performance_period",
+        "relative_performance_threshold",
+        "rvol_period",
+        "rvol_threshold",
+        "stop_loss_pct",
+        "take_profit_pct",
+        "trend_entry_threshold",
+        "trend_reversal_threshold",
+        "upper_band_buffer"
+      ],
+      "varying_parameters": [
+        "bb_period",
+        "bb_stddev",
+        "cooldown_bars",
+        "max_cash_fraction",
+        "relative_performance_period",
+        "relative_performance_threshold",
+        "rvol_period",
+        "rvol_threshold",
+        "stop_loss_pct",
+        "take_profit_pct",
+        "trend_entry_threshold",
+        "trend_reversal_threshold",
+        "upper_band_buffer"
+      ],
+      "bounds": {
+        "bb_period": [
+          10.0,
+          100.0
+        ],
+        "bb_stddev": [
+          0.5,
+          4.0
+        ],
+        "cooldown_bars": [
+          0.0,
+          100.0
+        ],
+        "max_cash_fraction": [
+          0.01,
+          0.5
+        ],
+        "relative_performance_period": [
+          10.0,
+          360.0
+        ],
+        "relative_performance_threshold": [
+          -0.1,
+          0.05
+        ],
+        "rvol_period": [
+          10.0,
+          120.0
+        ],
+        "rvol_threshold": [
+          1.0,
+          5.0
+        ],
+        "stop_loss_pct": [
+          0.01,
+          0.2
+        ],
+        "take_profit_pct": [
+          0.005,
+          0.5
+        ],
+        "trend_entry_threshold": [
+          0.1,
+          0.9135
+        ],
+        "trend_reversal_threshold": [
+          0.0,
+          1.0
+        ],
+        "upper_band_buffer": [
+          -0.25,
+          1.0
+        ]
+      },
+      "completed_trials": 500,
+      "plotted_trials": 468,
+      "n_neighbors": 15,
+      "embedded": true
+    }
+  }
+}

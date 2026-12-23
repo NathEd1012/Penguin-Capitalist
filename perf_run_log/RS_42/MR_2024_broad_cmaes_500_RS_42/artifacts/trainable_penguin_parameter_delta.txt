@@ -1,0 +1,54 @@
+Trainable parameter delta report generated at 2026-11-12T10:48:10.809269+00:00
+Format: initial -> after_training
+
+EmperorPenguin:
+  bb_period: 41 -> 73
+  bb_stddev: 1.2812 -> 3.3881246310414994
+  buy_rsi: 10.0099 -> 16.324507202878166
+  cooldown_bars: 71 -> 9
+  ker_entry_threshold: 40.907 -> 57.33203206699053
+  ker_period: 48 -> 36
+  ker_reversal_threshold: 40.7367 -> 2.7524838955526816
+  max_cash_fraction: 0.0559 -> 0.21699776106578125
+  relative_performance_period: 111 -> 297
+  relative_performance_threshold: 0.0074 -> -0.059873995836166864
+  rsi_period: 45 -> 45
+  rvol_period: 99 -> 58
+  rvol_threshold: 3.1798 -> 4.5213447255843855
+  sell_rsi: 87.0775 -> 73.72172826592805
+  stop_loss_pct: 0.0542 -> 0.03169254699601876
+  take_profit_pct: 0.303 -> 0.3418040789732759
+  trend_entry_threshold: 0.1318 -> 0.6120371278680553
+  trend_reversal_threshold: 0.5905 -> 0.20217975050348808
+  upper_band_buffer: 0.6706 -> 0.09367796956884733
+
+GentooPenguin:
+  buy_rsi: 10.0099 -> 24.953159310937714
+  cooldown_bars: 54 -> 46
+  ker_entry_threshold: 55.238 -> 25.379167312242128
+  ker_period: 20 -> 33
+  ker_reversal_threshold: 12.2766 -> 15.28676657021124
+  max_cash_fraction: 0.3416 -> 0.22024553594327032
+  relative_performance_period: 26 -> 315
+  relative_performance_threshold: -0.0955 -> -0.05042930830114411
+  rsi_period: 45 -> 48
+  rvol_period: 37 -> 120
+  rvol_threshold: 1.9306 -> 3.701875052896742
+  sell_rsi: 87.0775 -> 69.31500961414454
+  stop_loss_pct: 0.1795 -> 0.10457969955620142
+  take_profit_pct: 0.048 -> 0.25315711007232167
+
+RockhopperPenguin:
+  bb_period: 91 -> 90
+  bb_stddev: 0.8897 -> 2.9959795910581524
+  cooldown_bars: 94 -> 40
+  max_cash_fraction: 0.13 -> 0.12732955885320818
+  relative_performance_period: 289 -> 258
+  relative_performance_threshold: -0.087 -> -0.05422974587301852
+  rvol_period: 64 -> 81
+  rvol_threshold: 1.1271 -> 2.6802001521644585
+  stop_loss_pct: 0.0365 -> 0.11432858243343139
+  take_profit_pct: 0.0557 -> 0.11780389544297741
+  trend_entry_threshold: 0.3327 -> 0.6771050417957124
+  trend_reversal_threshold: 0.0937 -> 0.327909258976685
+  upper_band_buffer: 0.6769 -> 0.24882570393653225
